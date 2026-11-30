@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:34:00+05:30",
+ "generated_at": "2026-11-30T15:44:12+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -2698,41 +2698,6 @@
    ]
   },
   {
-   "company": "Manipal Payment & Identity Solutions Ltd.",
-   "slug": "manipal-payment-and-identity-solutions-ipo",
-   "url": "https://www.chittorgarh.com/ipo/manipal-payment-and-identity-solutions-ipo/2524/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-15",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE241U01028",
-   "nse_symbol": "MPIMANIPAL",
-   "bse_code": 544916,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-15",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
    "company": "Amtech Esters Ltd.",
    "slug": "amtech-esters-ipo",
    "url": "https://www.chittorgarh.com/ipo/amtech-esters-ipo/2207/",
@@ -2759,41 +2724,6 @@
      "Credora Partners Pvt.Ltd"
     ]
    ],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-15",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
-   "company": "LCC Projects Ltd.",
-   "slug": "lcc-projects-ipo",
-   "url": "https://www.chittorgarh.com/ipo/lcc-projects-ipo/2086/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-15",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1FPN01026",
-   "nse_symbol": "LCCPROJECT",
-   "bse_code": 544918,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
    "nonprom_pre_shares": null,
    "nonprom_pre_pct_of_post": null,
    "events": [
@@ -2878,6 +2808,41 @@
    ]
   },
   {
+   "company": "Manipal Payment & Identity Solutions Ltd.",
+   "slug": "manipal-payment-and-identity-solutions-ipo",
+   "url": "https://www.chittorgarh.com/ipo/manipal-payment-and-identity-solutions-ipo/2524/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-14",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE241U01028",
+   "nse_symbol": "MPIMANIPAL",
+   "bse_code": 544916,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-14",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
    "company": "Steamhouse India Ltd.",
    "slug": "steamhouse-india-ipo",
    "url": "https://www.chittorgarh.com/ipo/steamhouse-india-ipo/2514/",
@@ -2892,6 +2857,41 @@
    "isin": "INE0FRO01022",
    "nse_symbol": "STEAMHOUSE",
    "bse_code": 544914,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-14",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "LCC Projects Ltd.",
+   "slug": "lcc-projects-ipo",
+   "url": "https://www.chittorgarh.com/ipo/lcc-projects-ipo/2086/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-14",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1FPN01026",
+   "nse_symbol": "LCCPROJECT",
+   "bse_code": 544918,
    "pre_shares": null,
    "post_shares": null,
    "prom_pre_pct": null,
@@ -3503,41 +3503,6 @@
    ]
   },
   {
-   "company": "Lumino Industries Ltd.",
-   "slug": "lumino-industries-ipo",
-   "url": "https://www.chittorgarh.com/ipo/lumino-industries-ipo/2013/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-01",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE185Q01025",
-   "nse_symbol": "LUMINO",
-   "bse_code": 544894,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-01",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
    "company": "Kwick Forensic Solutions Ltd.",
    "slug": "kwick-forensic-solutions-ipo",
    "url": "https://www.chittorgarh.com/ipo/kwick-forensic-solutions-ipo/2757/",
@@ -3564,6 +3529,41 @@
      "Corporate Capital Ventures Pvt.Ltd"
     ]
    ],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-09-30",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Lumino Industries Ltd.",
+   "slug": "lumino-industries-ipo",
+   "url": "https://www.chittorgarh.com/ipo/lumino-industries-ipo/2013/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-09-30",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE185Q01025",
+   "nse_symbol": "LUMINO",
+   "bse_code": 544894,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
    "nonprom_pre_shares": null,
    "nonprom_pre_pct_of_post": null,
    "events": [
@@ -5184,7 +5184,7 @@
    "category": "Mainboard",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-21",
+   "d30": "2026-08-20",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -5204,7 +5204,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-21",
+     "d": "2026-08-20",
      "sh": null,
      "pct": null,
      "val": null,
@@ -5418,7 +5418,7 @@
    "category": "Mainboard",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-13",
+   "d30": "2026-08-12",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -5438,7 +5438,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-13",
+     "d": "2026-08-12",
      "sh": null,
      "pct": null,
      "val": null,
@@ -5453,7 +5453,7 @@
    "category": "Mainboard",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-12",
+   "d30": "2026-08-11",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -5473,7 +5473,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-12",
+     "d": "2026-08-11",
      "sh": null,
      "pct": null,
      "val": null,
