@@ -74,11 +74,4 @@ DTEND;VALUE=DATE:20261202
 SUMMARY:🔓 M.K.Sons Fine Jewels Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/mksons-fine-jewels-ipo/3100/
 END:VEVENT
-BEGIN:VEVENT
-UID:wiscon-industries-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:🔓 Wiscon Industries Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/wiscon-industries-ipo/3202/
-END:VEVENT
 END:VCALENDAR
