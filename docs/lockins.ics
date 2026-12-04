@@ -5,6 +5,13 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:foodlink-fb-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🔓 Foodlink F&B Holdings (India) Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/foodlink-fb-ipo/2493/
+END:VEVENT
+BEGIN:VEVENT
 UID:watrana-rentals-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -38,19 +45,5 @@ DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🔓 Vectras Enprocon Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/vectras-enprocon-ipo/2740/
-END:VEVENT
-BEGIN:VEVENT
-UID:hgs-india-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:🔓 HGS (India) Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/hgs-india-ipo/2981/
-END:VEVENT
-BEGIN:VEVENT
-UID:maxwell-engineering-solutions-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:🔓 Maxwell Engineering Solutions Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/maxwell-engineering-solutions-ipo/2704/
 END:VEVENT
 END:VCALENDAR
