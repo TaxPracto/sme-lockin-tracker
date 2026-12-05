@@ -39,11 +39,4 @@ DTEND;VALUE=DATE:20261206
 SUMMARY:🔓 Johnsoncab Electricals Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/johnsoncab-electricals-ipo/3217/
 END:VEVENT
-BEGIN:VEVENT
-UID:vectras-enprocon-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:🔓 Vectras Enprocon Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/vectras-enprocon-ipo/2740/
-END:VEVENT
 END:VCALENDAR
