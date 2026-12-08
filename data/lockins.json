@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:43:25+05:30",
+ "generated_at": "2026-12-08T17:35:39+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -7,6 +7,76 @@
   2026
  ],
  "records": [
+  {
+   "company": "Matangi Rubber Ltd.",
+   "slug": "matangi-rubber-ipo",
+   "url": "https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-02",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1DHT01017",
+   "nse_symbol": "MATANGI",
+   "bse_code": 545038,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-02",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "A J Packaging Ltd.",
+   "slug": "a-j-packaging-ipo",
+   "url": "https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-02",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE0HTK01014",
+   "nse_symbol": "AJPACK",
+   "bse_code": "",
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-02",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
   {
    "company": "Foodlink F&B Holdings (India) Ltd.",
    "slug": "foodlink-fb-ipo",

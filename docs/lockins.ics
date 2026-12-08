@@ -5,6 +5,20 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:matangi-rubber-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🔓 Matangi Rubber Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/
+END:VEVENT
+BEGIN:VEVENT
+UID:a-j-packaging-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🔓 A J Packaging Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/
+END:VEVENT
+BEGIN:VEVENT
 UID:foodlink-fb-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
