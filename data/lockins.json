@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:35:39+05:30",
+ "generated_at": "2026-12-09T18:44:47+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -7,6 +7,76 @@
   2026
  ],
  "records": [
+  {
+   "company": "Swara Baby Products Ltd.",
+   "slug": "swara-baby-products-ipo",
+   "url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-05",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1CDT01026",
+   "nse_symbol": "SWARA",
+   "bse_code": 545046,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-05",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Monomark Engineering (India) Ltd.",
+   "slug": "monomark-engineering-ipo",
+   "url": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-05",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1WHW01011",
+   "nse_symbol": "MONOMARK",
+   "bse_code": 545045,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-05",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
   {
    "company": "Matangi Rubber Ltd.",
    "slug": "matangi-rubber-ipo",
@@ -743,7 +813,7 @@
    ]
   },
   {
-   "company": "Zetwerk Manufacturing Business Ltd.",
+   "company": "Zetwerk Manufacturing Businesses Ltd.",
    "slug": "zetwerk-ipo",
    "url": "https://www.chittorgarh.com/ipo/zetwerk-ipo/3091/",
    "category": "Mainboard",

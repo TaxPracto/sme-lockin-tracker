@@ -5,6 +5,20 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:swara-baby-products-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🔓 Swara Baby Products Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/
+END:VEVENT
+BEGIN:VEVENT
+UID:monomark-engineering-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🔓 Monomark Engineering (India) Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/
+END:VEVENT
+BEGIN:VEVENT
 UID:matangi-rubber-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103

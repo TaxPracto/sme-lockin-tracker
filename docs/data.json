@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:35:39+05:30",
+ "generated_at": "2026-12-09T18:44:47+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -7,6 +7,86 @@
   2026
  ],
  "records": [
+  {
+   "company": "Swara Baby Products Ltd.",
+   "slug": "swara-baby-products-ipo",
+   "url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-05",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1CDT01026",
+   "nse_symbol": "SWARA",
+   "bse_code": 545046,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-05",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 107.27,
+   "close_date": "2026-12-09",
+   "avg_vol": 14887872,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "Monomark Engineering (India) Ltd.",
+   "slug": "monomark-engineering-ipo",
+   "url": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-05",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1WHW01011",
+   "nse_symbol": "MONOMARK",
+   "bse_code": 545045,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-05",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 80.85,
+   "close_date": "2026-12-09",
+   "avg_vol": 7830456,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
   {
    "company": "Matangi Rubber Ltd.",
    "slug": "matangi-rubber-ipo",
@@ -41,9 +121,9 @@
      "est": false
     }
    ],
-   "last_close": 180.6,
-   "close_date": "2026-12-08",
-   "avg_vol": 2143184,
+   "last_close": 189.63,
+   "close_date": "2026-12-09",
+   "avg_vol": 1378141,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -81,9 +161,9 @@
      "est": false
     }
    ],
-   "last_close": 210.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 1816800,
+   "last_close": 220.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 1019200,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -121,9 +201,9 @@
      "est": false
     }
    ],
-   "last_close": 189.27,
-   "close_date": "2026-12-08",
-   "avg_vol": 3506740,
+   "last_close": 191.54,
+   "close_date": "2026-12-09",
+   "avg_vol": 3130877,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -161,9 +241,9 @@
      "est": false
     }
    ],
-   "last_close": 253.3,
-   "close_date": "2026-12-08",
-   "avg_vol": 548550,
+   "last_close": 249.35,
+   "close_date": "2026-12-09",
+   "avg_vol": 502666,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -201,9 +281,9 @@
      "est": false
     }
    ],
-   "last_close": 135.95,
-   "close_date": "2026-12-08",
-   "avg_vol": 30070767,
+   "last_close": 136.12,
+   "close_date": "2026-12-09",
+   "avg_vol": 27530524,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -241,9 +321,9 @@
      "est": false
     }
    ],
-   "last_close": 257.03,
-   "close_date": "2026-12-08",
-   "avg_vol": 2797832,
+   "last_close": 251.94,
+   "close_date": "2026-12-09",
+   "avg_vol": 2591792,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -281,9 +361,9 @@
      "est": false
     }
    ],
-   "last_close": 270.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 106657,
+   "last_close": 262.75,
+   "close_date": "2026-12-09",
+   "avg_vol": 102054,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -321,9 +401,9 @@
      "est": false
     }
    ],
-   "last_close": 104.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 169200,
+   "last_close": 103.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 161945,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -361,9 +441,9 @@
      "est": false
     }
    ],
-   "last_close": 166.15,
-   "close_date": "2026-12-08",
-   "avg_vol": 232342,
+   "last_close": 169.95,
+   "close_date": "2026-12-09",
+   "avg_vol": 225109,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -401,9 +481,9 @@
      "est": false
     }
    ],
-   "last_close": 361.15,
-   "close_date": "2026-12-08",
-   "avg_vol": 282704,
+   "last_close": 374.45,
+   "close_date": "2026-12-09",
+   "avg_vol": 275018,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -441,9 +521,9 @@
      "est": false
     }
    ],
-   "last_close": 82.37,
-   "close_date": "2026-12-08",
-   "avg_vol": 1225240,
+   "last_close": 81.12,
+   "close_date": "2026-12-09",
+   "avg_vol": 1202450,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -481,9 +561,9 @@
      "est": false
     }
    ],
-   "last_close": 110.75,
-   "close_date": "2026-12-08",
-   "avg_vol": 233808,
+   "last_close": 110.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 225733,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -521,9 +601,9 @@
      "est": false
     }
    ],
-   "last_close": 156.33,
-   "close_date": "2026-12-08",
-   "avg_vol": 2335548,
+   "last_close": 155.46,
+   "close_date": "2026-12-09",
+   "avg_vol": 2259979,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -561,9 +641,9 @@
      "est": false
     }
    ],
-   "last_close": 226.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 295275,
+   "last_close": 229.8,
+   "close_date": "2026-12-09",
+   "avg_vol": 283632,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -601,9 +681,9 @@
      "est": false
     }
    ],
-   "last_close": 312.85,
-   "close_date": "2026-12-08",
-   "avg_vol": 17080322,
+   "last_close": 306.75,
+   "close_date": "2026-12-09",
+   "avg_vol": 16475386,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -641,9 +721,9 @@
      "est": false
     }
    ],
-   "last_close": 472.4,
-   "close_date": "2026-12-08",
-   "avg_vol": 3355163,
+   "last_close": 444.85,
+   "close_date": "2026-12-09",
+   "avg_vol": 3246293,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -681,9 +761,9 @@
      "est": false
     }
    ],
-   "last_close": 1969.9,
-   "close_date": "2026-12-08",
-   "avg_vol": 471764,
+   "last_close": 1902.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 457858,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -721,9 +801,9 @@
      "est": false
     }
    ],
-   "last_close": 71.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 109200,
+   "last_close": 72.4,
+   "close_date": "2026-12-09",
+   "avg_vol": 105092,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -761,9 +841,9 @@
      "est": false
     }
    ],
-   "last_close": 1403.1,
-   "close_date": "2026-12-08",
-   "avg_vol": 14670142,
+   "last_close": 1395.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 14273382,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -801,9 +881,9 @@
      "est": false
     }
    ],
-   "last_close": 896.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 1045670,
+   "last_close": 898.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 1019899,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -841,14 +921,14 @@
      "est": false
     }
    ],
-   "last_close": 1493.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 2837650,
+   "last_close": 1546.2,
+   "close_date": "2026-12-09",
+   "avg_vol": 2569887,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
   {
-   "company": "Zetwerk Manufacturing Business Ltd.",
+   "company": "Zetwerk Manufacturing Businesses Ltd.",
    "slug": "zetwerk-ipo",
    "url": "https://www.chittorgarh.com/ipo/zetwerk-ipo/3091/",
    "category": "Mainboard",
@@ -881,9 +961,9 @@
      "est": false
     }
    ],
-   "last_close": 194.54,
-   "close_date": "2026-12-08",
-   "avg_vol": 8839467,
+   "last_close": 196.24,
+   "close_date": "2026-12-09",
+   "avg_vol": 8306472,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -921,9 +1001,9 @@
      "est": false
     }
    ],
-   "last_close": 213.55,
-   "close_date": "2026-12-08",
-   "avg_vol": 64480,
+   "last_close": 216.15,
+   "close_date": "2026-12-09",
+   "avg_vol": 67893,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -961,9 +1041,9 @@
      "est": false
     }
    ],
-   "last_close": 777.95,
-   "close_date": "2026-12-08",
-   "avg_vol": 1611311,
+   "last_close": 774.15,
+   "close_date": "2026-12-09",
+   "avg_vol": 1316891,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1001,9 +1081,9 @@
      "est": false
     }
    ],
-   "last_close": 529.75,
-   "close_date": "2026-12-08",
-   "avg_vol": 1685176,
+   "last_close": 528.1,
+   "close_date": "2026-12-09",
+   "avg_vol": 1567245,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1041,9 +1121,9 @@
      "est": false
     }
    ],
-   "last_close": 105.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 103840,
+   "last_close": 101.7,
+   "close_date": "2026-12-09",
+   "avg_vol": 108840,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1081,9 +1161,9 @@
      "est": false
     }
    ],
-   "last_close": 265.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 294306,
+   "last_close": 256.55,
+   "close_date": "2026-12-09",
+   "avg_vol": 281085,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1121,9 +1201,9 @@
      "est": false
     }
    ],
-   "last_close": 51.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 86866,
+   "last_close": 50.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 86200,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1161,9 +1241,9 @@
      "est": false
     }
    ],
-   "last_close": 325.35,
-   "close_date": "2026-12-08",
-   "avg_vol": 899595,
+   "last_close": 325.05,
+   "close_date": "2026-12-09",
+   "avg_vol": 802315,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1206,9 +1286,9 @@
      "est": false
     }
    ],
-   "last_close": 45.26,
-   "close_date": "2026-12-08",
-   "avg_vol": 59000,
+   "last_close": 42.75,
+   "close_date": "2026-12-09",
+   "avg_vol": 59600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1251,9 +1331,9 @@
      "est": false
     }
    ],
-   "last_close": 156.45,
-   "close_date": "2026-12-08",
-   "avg_vol": 81260,
+   "last_close": 149.65,
+   "close_date": "2026-12-09",
+   "avg_vol": 82140,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1296,9 +1376,9 @@
      "est": false
     }
    ],
-   "last_close": 69.12,
-   "close_date": "2026-12-08",
-   "avg_vol": 41280,
+   "last_close": 67.83,
+   "close_date": "2026-12-09",
+   "avg_vol": 40640,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1341,9 +1421,9 @@
      "est": false
     }
    ],
-   "last_close": 115.7,
-   "close_date": "2026-12-08",
-   "avg_vol": 16920,
+   "last_close": 108.6,
+   "close_date": "2026-12-09",
+   "avg_vol": 18420,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1386,9 +1466,9 @@
      "est": false
     }
    ],
-   "last_close": 47.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 34800,
+   "last_close": 47.37,
+   "close_date": "2026-12-09",
+   "avg_vol": 30933,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1431,9 +1511,9 @@
      "est": false
     }
    ],
-   "last_close": 680.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 34000,
+   "last_close": 693.8,
+   "close_date": "2026-12-09",
+   "avg_vol": 27400,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1476,9 +1556,9 @@
      "est": false
     }
    ],
-   "last_close": 103.82,
-   "close_date": "2026-12-08",
-   "avg_vol": 65120,
+   "last_close": 112.24,
+   "close_date": "2026-12-09",
+   "avg_vol": 67200,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1521,9 +1601,9 @@
      "est": false
     }
    ],
-   "last_close": 142.35,
-   "close_date": "2026-12-08",
-   "avg_vol": 47080,
+   "last_close": 135.25,
+   "close_date": "2026-12-09",
+   "avg_vol": 46480,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1561,9 +1641,9 @@
      "est": false
     }
    ],
-   "last_close": 108.76,
-   "close_date": "2026-12-08",
-   "avg_vol": 666706,
+   "last_close": 105.95,
+   "close_date": "2026-12-09",
+   "avg_vol": 657824,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1601,9 +1681,9 @@
      "est": false
     }
    ],
-   "last_close": 132.91,
-   "close_date": "2026-12-08",
-   "avg_vol": 28880,
+   "last_close": 132.26,
+   "close_date": "2026-12-09",
+   "avg_vol": 26980,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1646,9 +1726,9 @@
      "est": false
     }
    ],
-   "last_close": 60.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 28560,
+   "last_close": 62.55,
+   "close_date": "2026-12-09",
+   "avg_vol": 28120,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1691,9 +1771,9 @@
      "est": false
     }
    ],
-   "last_close": 176.5,
-   "close_date": "2026-12-08",
-   "avg_vol": 52760,
+   "last_close": 181.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 49360,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1731,9 +1811,9 @@
      "est": false
     }
    ],
-   "last_close": 18.35,
-   "close_date": "2026-12-08",
-   "avg_vol": 4555834,
+   "last_close": 18.33,
+   "close_date": "2026-12-09",
+   "avg_vol": 4271923,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1771,9 +1851,9 @@
      "est": false
     }
    ],
-   "last_close": 354.85,
-   "close_date": "2026-12-08",
-   "avg_vol": 424229,
+   "last_close": 352.6,
+   "close_date": "2026-12-09",
+   "avg_vol": 413482,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1811,9 +1891,9 @@
      "est": false
     }
    ],
-   "last_close": 107.87,
-   "close_date": "2026-12-08",
-   "avg_vol": 1185543,
+   "last_close": 108.62,
+   "close_date": "2026-12-09",
+   "avg_vol": 1142627,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1851,9 +1931,9 @@
      "est": false
     }
    ],
-   "last_close": 252.93,
-   "close_date": "2026-12-08",
-   "avg_vol": 186277,
+   "last_close": 264.29,
+   "close_date": "2026-12-09",
+   "avg_vol": 165200,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1936,9 +2016,9 @@
      "est": false
     }
    ],
-   "last_close": 52.59,
-   "close_date": "2026-12-08",
-   "avg_vol": 57965179,
+   "last_close": 51.81,
+   "close_date": "2026-12-09",
+   "avg_vol": 57346514,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1981,9 +2061,9 @@
      "est": false
     }
    ],
-   "last_close": 112.7,
-   "close_date": "2026-12-08",
-   "avg_vol": 36333,
+   "last_close": 111.2,
+   "close_date": "2026-12-09",
+   "avg_vol": 33666,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2021,9 +2101,9 @@
      "est": false
     }
    ],
-   "last_close": 565.45,
-   "close_date": "2026-12-08",
-   "avg_vol": 1484927,
+   "last_close": 557.25,
+   "close_date": "2026-12-09",
+   "avg_vol": 1502629,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2066,9 +2146,9 @@
      "est": false
     }
    ],
-   "last_close": 94.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 45653,
+   "last_close": 94.1,
+   "close_date": "2026-12-09",
+   "avg_vol": 46773,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2111,9 +2191,9 @@
      "est": false
     }
    ],
-   "last_close": 117.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 25800,
+   "last_close": 114.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 24320,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2151,9 +2231,9 @@
      "est": false
     }
    ],
-   "last_close": 311.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 459181,
+   "last_close": 303.1,
+   "close_date": "2026-12-09",
+   "avg_vol": 453372,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2191,9 +2271,9 @@
      "est": false
     }
    ],
-   "last_close": 168.78,
-   "close_date": "2026-12-08",
-   "avg_vol": 601938,
+   "last_close": 162.37,
+   "close_date": "2026-12-09",
+   "avg_vol": 596443,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2231,9 +2311,9 @@
      "est": false
     }
    ],
-   "last_close": 305.9,
-   "close_date": "2026-12-08",
-   "avg_vol": 449311,
+   "last_close": 303.3,
+   "close_date": "2026-12-09",
+   "avg_vol": 436384,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2271,9 +2351,9 @@
      "est": false
     }
    ],
-   "last_close": 190.08,
-   "close_date": "2026-12-08",
-   "avg_vol": 150652,
+   "last_close": 187.08,
+   "close_date": "2026-12-09",
+   "avg_vol": 146821,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2316,9 +2396,9 @@
      "est": false
     }
    ],
-   "last_close": 168.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 86640,
+   "last_close": 164.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 81400,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2361,9 +2441,9 @@
      "est": false
     }
    ],
-   "last_close": 50.79,
-   "close_date": "2026-12-08",
-   "avg_vol": 26200,
+   "last_close": 53.06,
+   "close_date": "2026-12-09",
+   "avg_vol": 25500,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2406,9 +2486,9 @@
      "est": false
     }
    ],
-   "last_close": 145.95,
-   "close_date": "2026-12-08",
-   "avg_vol": 45120,
+   "last_close": 135.75,
+   "close_date": "2026-12-09",
+   "avg_vol": 44560,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2446,9 +2526,9 @@
      "est": false
     }
    ],
-   "last_close": 131.84,
-   "close_date": "2026-12-08",
-   "avg_vol": 670549,
+   "last_close": 130.29,
+   "close_date": "2026-12-09",
+   "avg_vol": 648444,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2491,9 +2571,9 @@
      "est": false
     }
    ],
-   "last_close": 120.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 46560,
+   "last_close": 120.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 44240,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2536,9 +2616,9 @@
      "est": false
     }
    ],
-   "last_close": 41.7,
-   "close_date": "2026-12-08",
-   "avg_vol": 70000,
+   "last_close": 41.9,
+   "close_date": "2026-12-09",
+   "avg_vol": 69000,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2581,9 +2661,9 @@
      "est": false
     }
    ],
-   "last_close": 234.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 72280,
+   "last_close": 277.75,
+   "close_date": "2026-12-09",
+   "avg_vol": 79280,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2626,9 +2706,9 @@
      "est": false
     }
    ],
-   "last_close": 94.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 24680,
+   "last_close": 93.05,
+   "close_date": "2026-12-09",
+   "avg_vol": 24520,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2666,9 +2746,9 @@
      "est": false
     }
    ],
-   "last_close": 2355.3,
-   "close_date": "2026-12-08",
-   "avg_vol": 4848147,
+   "last_close": 2394.8,
+   "close_date": "2026-12-09",
+   "avg_vol": 4946318,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2706,9 +2786,9 @@
      "est": false
     }
    ],
-   "last_close": 140.11,
-   "close_date": "2026-12-08",
-   "avg_vol": 505857,
+   "last_close": 142.31,
+   "close_date": "2026-12-09",
+   "avg_vol": 492504,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2746,9 +2826,9 @@
      "est": false
     }
    ],
-   "last_close": 650.35,
-   "close_date": "2026-12-08",
-   "avg_vol": 856322,
+   "last_close": 646.2,
+   "close_date": "2026-12-09",
+   "avg_vol": 814248,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2786,9 +2866,9 @@
      "est": false
     }
    ],
-   "last_close": 161.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 139008,
+   "last_close": 162.75,
+   "close_date": "2026-12-09",
+   "avg_vol": 135000,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2826,9 +2906,9 @@
      "est": false
     }
    ],
-   "last_close": 109.92,
-   "close_date": "2026-12-08",
-   "avg_vol": 6900006,
+   "last_close": 109.09,
+   "close_date": "2026-12-09",
+   "avg_vol": 5603597,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2871,9 +2951,9 @@
      "est": false
     }
    ],
-   "last_close": 43.1,
-   "close_date": "2026-12-08",
-   "avg_vol": 17533,
+   "last_close": 42.85,
+   "close_date": "2026-12-09",
+   "avg_vol": 16600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2916,9 +2996,9 @@
      "est": false
     }
    ],
-   "last_close": 253.6,
-   "close_date": "2026-12-08",
-   "avg_vol": 87080,
+   "last_close": 254.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 85300,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2961,9 +3041,9 @@
      "est": false
     }
    ],
-   "last_close": 99.18,
-   "close_date": "2026-12-08",
-   "avg_vol": 57120,
+   "last_close": 100.48,
+   "close_date": "2026-12-09",
+   "avg_vol": 59840,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3007,8 +3087,8 @@
     }
    ],
    "last_close": 49.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 12106,
+   "close_date": "2026-12-09",
+   "avg_vol": 11946,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3047,8 +3127,8 @@
     }
    ],
    "last_close": 46.11,
-   "close_date": "2026-12-08",
-   "avg_vol": 312058,
+   "close_date": "2026-12-09",
+   "avg_vol": 297396,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3091,9 +3171,9 @@
      "est": false
     }
    ],
-   "last_close": 88.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 28480,
+   "last_close": 88.2,
+   "close_date": "2026-12-09",
+   "avg_vol": 33920,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3131,9 +3211,9 @@
      "est": false
     }
    ],
-   "last_close": 164.54,
-   "close_date": "2026-12-08",
-   "avg_vol": 3052715,
+   "last_close": 161.04,
+   "close_date": "2026-12-09",
+   "avg_vol": 3070826,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3176,9 +3256,9 @@
      "est": false
     }
    ],
-   "last_close": 167.45,
-   "close_date": "2026-12-08",
-   "avg_vol": 61266,
+   "last_close": 165.45,
+   "close_date": "2026-12-09",
+   "avg_vol": 62680,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3221,9 +3301,9 @@
      "est": false
     }
    ],
-   "last_close": 64.09,
-   "close_date": "2026-12-08",
-   "avg_vol": 42346,
+   "last_close": 64.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 38186,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3261,9 +3341,9 @@
      "est": false
     }
    ],
-   "last_close": 602.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 1101184,
+   "last_close": 593.45,
+   "close_date": "2026-12-09",
+   "avg_vol": 1105111,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3301,9 +3381,9 @@
      "est": false
     }
    ],
-   "last_close": 130.38,
-   "close_date": "2026-12-08",
-   "avg_vol": 779058,
+   "last_close": 133.03,
+   "close_date": "2026-12-09",
+   "avg_vol": 752567,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3341,9 +3421,9 @@
      "est": false
     }
    ],
-   "last_close": 315.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 288297,
+   "last_close": 305.05,
+   "close_date": "2026-12-09",
+   "avg_vol": 295639,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3381,9 +3461,9 @@
      "est": false
     }
    ],
-   "last_close": 161.93,
-   "close_date": "2026-12-08",
-   "avg_vol": 2304123,
+   "last_close": 161.91,
+   "close_date": "2026-12-09",
+   "avg_vol": 2221920,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3421,9 +3501,9 @@
      "est": false
     }
    ],
-   "last_close": 120.33,
-   "close_date": "2026-12-08",
-   "avg_vol": 182530,
+   "last_close": 120.23,
+   "close_date": "2026-12-09",
+   "avg_vol": 180995,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3461,9 +3541,9 @@
      "est": false
     }
    ],
-   "last_close": 387.45,
-   "close_date": "2026-12-08",
-   "avg_vol": 613345,
+   "last_close": 378.55,
+   "close_date": "2026-12-09",
+   "avg_vol": 605736,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3501,9 +3581,9 @@
      "est": false
     }
    ],
-   "last_close": 1019.3,
-   "close_date": "2026-12-08",
-   "avg_vol": 1701850,
+   "last_close": 1011.8,
+   "close_date": "2026-12-09",
+   "avg_vol": 1585215,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3541,9 +3621,9 @@
      "est": false
     }
    ],
-   "last_close": 785.15,
-   "close_date": "2026-12-08",
-   "avg_vol": 85645,
+   "last_close": 785.2,
+   "close_date": "2026-12-09",
+   "avg_vol": 83265,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3581,9 +3661,9 @@
      "est": false
     }
    ],
-   "last_close": 254.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 1423553,
+   "last_close": 256.45,
+   "close_date": "2026-12-09",
+   "avg_vol": 1377672,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3621,9 +3701,9 @@
      "est": false
     }
    ],
-   "last_close": 83.83,
-   "close_date": "2026-12-08",
-   "avg_vol": 735713,
+   "last_close": 82.2,
+   "close_date": "2026-12-09",
+   "avg_vol": 738782,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3666,9 +3746,9 @@
      "est": false
     }
    ],
-   "last_close": 125.4,
-   "close_date": "2026-12-08",
-   "avg_vol": 42466,
+   "last_close": 119.65,
+   "close_date": "2026-12-09",
+   "avg_vol": 42900,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3706,9 +3786,9 @@
      "est": false
     }
    ],
-   "last_close": 183.04,
-   "close_date": "2026-12-08",
-   "avg_vol": 1469664,
+   "last_close": 181.11,
+   "close_date": "2026-12-09",
+   "avg_vol": 1264358,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3746,9 +3826,9 @@
      "est": false
     }
    ],
-   "last_close": 293.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 776299,
+   "last_close": 316.3,
+   "close_date": "2026-12-09",
+   "avg_vol": 800250,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3791,9 +3871,9 @@
      "est": false
     }
    ],
-   "last_close": 35.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 8000,
+   "last_close": 34.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 9400,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3836,9 +3916,9 @@
      "est": false
     }
    ],
-   "last_close": 119.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 33280,
+   "last_close": 116.1,
+   "close_date": "2026-12-09",
+   "avg_vol": 34400,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3881,9 +3961,9 @@
      "est": false
     }
    ],
-   "last_close": 189.45,
-   "close_date": "2026-12-08",
-   "avg_vol": 87786,
+   "last_close": 186.45,
+   "close_date": "2026-12-09",
+   "avg_vol": 85973,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3921,9 +4001,9 @@
      "est": false
     }
    ],
-   "last_close": 537.1,
-   "close_date": "2026-12-08",
-   "avg_vol": 55722,
+   "last_close": 558.9,
+   "close_date": "2026-12-09",
+   "avg_vol": 61969,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3961,9 +4041,9 @@
      "est": false
     }
    ],
-   "last_close": 257.7,
-   "close_date": "2026-12-08",
-   "avg_vol": 60859,
+   "last_close": 258.3,
+   "close_date": "2026-12-09",
+   "avg_vol": 55209,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4001,9 +4081,9 @@
      "est": false
     }
    ],
-   "last_close": 1079.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 778038,
+   "last_close": 1102.3,
+   "close_date": "2026-12-09",
+   "avg_vol": 733121,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4047,8 +4127,8 @@
     }
    ],
    "last_close": 177.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 21933,
+   "close_date": "2026-12-09",
+   "avg_vol": 21100,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4091,9 +4171,9 @@
      "est": false
     }
    ],
-   "last_close": 34.11,
-   "close_date": "2026-12-08",
-   "avg_vol": 49100,
+   "last_close": 34.45,
+   "close_date": "2026-12-09",
+   "avg_vol": 51400,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4136,9 +4216,9 @@
      "est": false
     }
    ],
-   "last_close": 106.5,
-   "close_date": "2026-12-08",
-   "avg_vol": 142400,
+   "last_close": 108.75,
+   "close_date": "2026-12-09",
+   "avg_vol": 143626,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4176,9 +4256,9 @@
      "est": false
     }
    ],
-   "last_close": 90.58,
-   "close_date": "2026-12-08",
-   "avg_vol": 3203667,
+   "last_close": 89.64,
+   "close_date": "2026-12-09",
+   "avg_vol": 3175218,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4221,9 +4301,9 @@
      "est": false
     }
    ],
-   "last_close": 109.8,
-   "close_date": "2026-12-08",
-   "avg_vol": 48120,
+   "last_close": 102.25,
+   "close_date": "2026-12-09",
+   "avg_vol": 49320,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4266,9 +4346,9 @@
      "est": false
     }
    ],
-   "last_close": 83.4,
-   "close_date": "2026-12-08",
-   "avg_vol": 34240,
+   "last_close": 84.55,
+   "close_date": "2026-12-09",
+   "avg_vol": 32800,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4306,9 +4386,9 @@
      "est": false
     }
    ],
-   "last_close": 1518.4,
-   "close_date": "2026-12-08",
-   "avg_vol": 651570,
+   "last_close": 1562.4,
+   "close_date": "2026-12-09",
+   "avg_vol": 637158,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4346,9 +4426,9 @@
      "est": false
     }
    ],
-   "last_close": 71.06,
-   "close_date": "2026-12-08",
-   "avg_vol": 785622,
+   "last_close": 72.07,
+   "close_date": "2026-12-09",
+   "avg_vol": 771077,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4386,9 +4466,9 @@
      "est": false
     }
    ],
-   "last_close": 119.7,
-   "close_date": "2026-12-08",
-   "avg_vol": 2899976,
+   "last_close": 118.01,
+   "close_date": "2026-12-09",
+   "avg_vol": 2891450,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4426,9 +4506,9 @@
      "est": false
     }
    ],
-   "last_close": 932.15,
-   "close_date": "2026-12-08",
-   "avg_vol": 312925,
+   "last_close": 911.9,
+   "close_date": "2026-12-09",
+   "avg_vol": 295319,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4466,9 +4546,9 @@
      "est": false
     }
    ],
-   "last_close": 553.45,
-   "close_date": "2026-12-08",
-   "avg_vol": 1307195,
+   "last_close": 548.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 1290010,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4506,9 +4586,9 @@
      "est": false
     }
    ],
-   "last_close": 125.47,
-   "close_date": "2026-12-08",
-   "avg_vol": 889858,
+   "last_close": 129.03,
+   "close_date": "2026-12-09",
+   "avg_vol": 889297,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4546,9 +4626,9 @@
      "est": false
     }
    ],
-   "last_close": 75.09,
-   "close_date": "2026-12-08",
-   "avg_vol": 1487531,
+   "last_close": 76.11,
+   "close_date": "2026-12-09",
+   "avg_vol": 1397041,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4586,9 +4666,9 @@
      "est": false
     }
    ],
-   "last_close": 601.45,
-   "close_date": "2026-12-08",
-   "avg_vol": 508705,
+   "last_close": 605.45,
+   "close_date": "2026-12-09",
+   "avg_vol": 514129,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4631,9 +4711,9 @@
      "est": false
     }
    ],
-   "last_close": 130.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 91480,
+   "last_close": 129.95,
+   "close_date": "2026-12-09",
+   "avg_vol": 94720,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4671,9 +4751,9 @@
      "est": false
     }
    ],
-   "last_close": 47.97,
-   "close_date": "2026-12-08",
-   "avg_vol": 3825801,
+   "last_close": 46.85,
+   "close_date": "2026-12-09",
+   "avg_vol": 3850612,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4711,9 +4791,9 @@
      "est": false
     }
    ],
-   "last_close": 315.9,
-   "close_date": "2026-12-08",
-   "avg_vol": 2873175,
+   "last_close": 311.25,
+   "close_date": "2026-12-09",
+   "avg_vol": 2828148,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4756,9 +4836,9 @@
      "est": false
     }
    ],
-   "last_close": 378.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 37266,
+   "last_close": 384.8,
+   "close_date": "2026-12-09",
+   "avg_vol": 36883,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4801,9 +4881,9 @@
      "est": false
     }
    ],
-   "last_close": 475.7,
-   "close_date": "2026-12-08",
-   "avg_vol": 65900,
+   "last_close": 485.6,
+   "close_date": "2026-12-09",
+   "avg_vol": 66230,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4846,9 +4926,9 @@
      "est": false
     }
    ],
-   "last_close": 105.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 32440,
+   "last_close": 101.7,
+   "close_date": "2026-12-09",
+   "avg_vol": 31720,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4886,9 +4966,9 @@
      "est": false
     }
    ],
-   "last_close": 397.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 402541,
+   "last_close": 391.9,
+   "close_date": "2026-12-09",
+   "avg_vol": 394171,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4926,9 +5006,9 @@
      "est": false
     }
    ],
-   "last_close": 118.99,
-   "close_date": "2026-12-08",
-   "avg_vol": 4927928,
+   "last_close": 119.52,
+   "close_date": "2026-12-09",
+   "avg_vol": 4937177,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4971,9 +5051,9 @@
      "est": false
     }
    ],
-   "last_close": 88.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 17766,
+   "last_close": 88.8,
+   "close_date": "2026-12-09",
+   "avg_vol": 16866,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5011,9 +5091,9 @@
      "est": false
     }
    ],
-   "last_close": 319.95,
-   "close_date": "2026-12-08",
-   "avg_vol": 1059496,
+   "last_close": 315.1,
+   "close_date": "2026-12-09",
+   "avg_vol": 1138705,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5056,9 +5136,9 @@
      "est": false
     }
    ],
-   "last_close": 100.9,
-   "close_date": "2026-12-08",
-   "avg_vol": 24840,
+   "last_close": 98.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 24960,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5096,9 +5176,9 @@
      "est": false
     }
    ],
-   "last_close": 1697.5,
-   "close_date": "2026-12-08",
-   "avg_vol": 568900,
+   "last_close": 1710.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 594991,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5136,9 +5216,9 @@
      "est": false
     }
    ],
-   "last_close": 1438.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 582271,
+   "last_close": 1452.4,
+   "close_date": "2026-12-09",
+   "avg_vol": 572281,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5181,9 +5261,9 @@
      "est": false
     }
    ],
-   "last_close": 152.25,
-   "close_date": "2026-12-08",
-   "avg_vol": 57386,
+   "last_close": 155.6,
+   "close_date": "2026-12-09",
+   "avg_vol": 58213,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5221,9 +5301,9 @@
      "est": false
     }
    ],
-   "last_close": 149.78,
-   "close_date": "2026-12-08",
-   "avg_vol": 2170064,
+   "last_close": 147.93,
+   "close_date": "2026-12-09",
+   "avg_vol": 2178611,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5261,9 +5341,9 @@
      "est": false
     }
    ],
-   "last_close": 564.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 1577630,
+   "last_close": 572.65,
+   "close_date": "2026-12-09",
+   "avg_vol": 1543135,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5301,9 +5381,9 @@
      "est": false
     }
    ],
-   "last_close": 39.18,
-   "close_date": "2026-12-08",
-   "avg_vol": 1714561,
+   "last_close": 39.28,
+   "close_date": "2026-12-09",
+   "avg_vol": 1694097,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5391,9 +5471,9 @@
      "est": false
     }
    ],
-   "last_close": 172.05,
-   "close_date": "2026-12-07",
-   "avg_vol": 13920,
+   "last_close": 167.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 13840,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5436,9 +5516,9 @@
      "est": false
     }
    ],
-   "last_close": 361.35,
-   "close_date": "2026-12-08",
-   "avg_vol": 87840,
+   "last_close": 367.7,
+   "close_date": "2026-12-09",
+   "avg_vol": 87160,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5481,9 +5561,9 @@
      "est": false
     }
    ],
-   "last_close": 131.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 26600,
+   "last_close": 130.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 25040,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5526,9 +5606,9 @@
      "est": false
     }
    ],
-   "last_close": 108.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 13120,
+   "last_close": 109.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 11840,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5566,9 +5646,9 @@
      "est": false
     }
    ],
-   "last_close": 740.7,
-   "close_date": "2026-12-08",
-   "avg_vol": 1347269,
+   "last_close": 730.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 1322847,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5606,9 +5686,9 @@
      "est": false
     }
    ],
-   "last_close": 244.83,
-   "close_date": "2026-12-08",
-   "avg_vol": 258658,
+   "last_close": 245.02,
+   "close_date": "2026-12-09",
+   "avg_vol": 243450,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5652,7 +5732,7 @@
     }
    ],
    "last_close": 63.5,
-   "close_date": "2026-12-08",
+   "close_date": "2026-12-09",
    "avg_vol": 48266,
    "issue_px": null,
    "chg_from_issue_pct": null
@@ -5691,9 +5771,9 @@
      "est": false
     }
    ],
-   "last_close": 785.9,
-   "close_date": "2026-12-08",
-   "avg_vol": 1083158,
+   "last_close": 799.9,
+   "close_date": "2026-12-09",
+   "avg_vol": 1152654,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5736,9 +5816,9 @@
      "est": false
     }
    ],
-   "last_close": 1107.9,
-   "close_date": "2026-12-08",
-   "avg_vol": 75293,
+   "last_close": 1182.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 76133,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5781,9 +5861,9 @@
      "est": false
     }
    ],
-   "last_close": 117.1,
-   "close_date": "2026-12-08",
-   "avg_vol": 25700,
+   "last_close": 113.9,
+   "close_date": "2026-12-09",
+   "avg_vol": 25466,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5821,9 +5901,9 @@
      "est": false
     }
    ],
-   "last_close": 250.25,
-   "close_date": "2026-12-08",
-   "avg_vol": 375859,
+   "last_close": 250.15,
+   "close_date": "2026-12-09",
+   "avg_vol": 328094,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5861,9 +5941,9 @@
      "est": false
     }
    ],
-   "last_close": 1407.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 1205889,
+   "last_close": 1433.7,
+   "close_date": "2026-12-09",
+   "avg_vol": 1145737,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5901,9 +5981,9 @@
      "est": false
     }
    ],
-   "last_close": 481.75,
-   "close_date": "2026-12-08",
-   "avg_vol": 467206,
+   "last_close": 485.85,
+   "close_date": "2026-12-09",
+   "avg_vol": 478762,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5946,9 +6026,9 @@
      "est": false
     }
    ],
-   "last_close": 44.43,
-   "close_date": "2026-12-08",
-   "avg_vol": 10466,
+   "last_close": 43.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 11000,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5991,9 +6071,9 @@
      "est": false
     }
    ],
-   "last_close": 145.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 45306,
+   "last_close": 144.25,
+   "close_date": "2026-12-09",
+   "avg_vol": 44000,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6031,9 +6111,9 @@
      "est": false
     }
    ],
-   "last_close": 551.7,
-   "close_date": "2026-12-08",
-   "avg_vol": 331345,
+   "last_close": 543.95,
+   "close_date": "2026-12-09",
+   "avg_vol": 330988,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6076,9 +6156,9 @@
      "est": false
     }
    ],
-   "last_close": 203.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 27100,
+   "last_close": 204.7,
+   "close_date": "2026-12-09",
+   "avg_vol": 25260,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6116,9 +6196,9 @@
      "est": false
     }
    ],
-   "last_close": 513.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 1287462,
+   "last_close": 515.4,
+   "close_date": "2026-12-09",
+   "avg_vol": 1196093,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6161,9 +6241,9 @@
      "est": false
     }
    ],
-   "last_close": 759.35,
-   "close_date": "2026-12-08",
-   "avg_vol": 129816,
+   "last_close": 746.3,
+   "close_date": "2026-12-09",
+   "avg_vol": 130976,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6208,9 +6288,9 @@
      "est": false
     }
    ],
-   "last_close": 304.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 32173,
+   "last_close": 316.15,
+   "close_date": "2026-12-09",
+   "avg_vol": 30733,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6255,9 +6335,9 @@
      "est": false
     }
    ],
-   "last_close": 63.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 11000,
+   "last_close": 61.05,
+   "close_date": "2026-12-09",
+   "avg_vol": 9800,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6295,9 +6375,9 @@
      "est": false
     }
    ],
-   "last_close": 207.19,
-   "close_date": "2026-12-08",
-   "avg_vol": 484838,
+   "last_close": 203.55,
+   "close_date": "2026-12-09",
+   "avg_vol": 485253,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6335,9 +6415,9 @@
      "est": false
     }
    ],
-   "last_close": 541.65,
-   "close_date": "2026-12-08",
-   "avg_vol": 140424,
+   "last_close": 528.2,
+   "close_date": "2026-12-09",
+   "avg_vol": 141708,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6382,9 +6462,9 @@
      "est": false
     }
    ],
-   "last_close": 121.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 71640,
+   "last_close": 123.55,
+   "close_date": "2026-12-09",
+   "avg_vol": 74840,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6422,9 +6502,9 @@
      "est": false
     }
    ],
-   "last_close": 196.58,
-   "close_date": "2026-12-08",
-   "avg_vol": 565559,
+   "last_close": 197.59,
+   "close_date": "2026-12-09",
+   "avg_vol": 572961,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6469,9 +6549,9 @@
      "est": false
     }
    ],
-   "last_close": 134.9,
-   "close_date": "2026-12-08",
-   "avg_vol": 10066,
+   "last_close": 161.6,
+   "close_date": "2026-12-09",
+   "avg_vol": 14833,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6517,8 +6597,8 @@
     }
    ],
    "last_close": 126.3,
-   "close_date": "2026-12-08",
-   "avg_vol": 9813,
+   "close_date": "2026-12-09",
+   "avg_vol": 9120,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6563,9 +6643,9 @@
      "est": false
     }
    ],
-   "last_close": 138.1,
-   "close_date": "2026-12-08",
-   "avg_vol": 25500,
+   "last_close": 135.35,
+   "close_date": "2026-12-09",
+   "avg_vol": 23766,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6603,9 +6683,9 @@
      "est": false
     }
    ],
-   "last_close": 77.98,
-   "close_date": "2026-12-08",
-   "avg_vol": 202695,
+   "last_close": 77.47,
+   "close_date": "2026-12-09",
+   "avg_vol": 201031,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6643,9 +6723,9 @@
      "est": false
     }
    ],
-   "last_close": 293.55,
-   "close_date": "2026-12-08",
-   "avg_vol": 141755,
+   "last_close": 295.85,
+   "close_date": "2026-12-09",
+   "avg_vol": 137017,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6690,8 +6770,8 @@
      "est": false
     }
    ],
-   "last_close": 196.4,
-   "close_date": "2026-12-08",
+   "last_close": 194.55,
+   "close_date": "2026-12-09",
    "avg_vol": 16000,
    "issue_px": null,
    "chg_from_issue_pct": null
@@ -6730,9 +6810,9 @@
      "est": false
     }
    ],
-   "last_close": 93.88,
-   "close_date": "2026-12-08",
-   "avg_vol": 857849,
+   "last_close": 91.67,
+   "close_date": "2026-12-09",
+   "avg_vol": 847713,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6778,8 +6858,8 @@
     }
    ],
    "last_close": 40.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 15040,
+   "close_date": "2026-12-09",
+   "avg_vol": 15253,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6817,9 +6897,9 @@
      "est": false
     }
    ],
-   "last_close": 63.62,
-   "close_date": "2026-12-08",
-   "avg_vol": 482254,
+   "last_close": 62.68,
+   "close_date": "2026-12-09",
+   "avg_vol": 489307,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6864,9 +6944,9 @@
      "est": false
     }
    ],
-   "last_close": 251.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 14900,
+   "last_close": 249.7,
+   "close_date": "2026-12-09",
+   "avg_vol": 14760,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6911,9 +6991,9 @@
      "est": false
     }
    ],
-   "last_close": 164.4,
-   "close_date": "2026-12-08",
-   "avg_vol": 31040,
+   "last_close": 163.1,
+   "close_date": "2026-12-09",
+   "avg_vol": 30740,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6958,9 +7038,9 @@
      "est": false
     }
    ],
-   "last_close": 131.65,
-   "close_date": "2026-12-08",
-   "avg_vol": 35320,
+   "last_close": 135.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 35080,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7005,9 +7085,9 @@
      "est": false
     }
    ],
-   "last_close": 191.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 89716,
+   "last_close": 185.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 86650,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7052,9 +7132,9 @@
      "est": false
     }
    ],
-   "last_close": 77.35,
-   "close_date": "2026-12-08",
-   "avg_vol": 31960,
+   "last_close": 77.1,
+   "close_date": "2026-12-09",
+   "avg_vol": 30520,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7092,9 +7172,9 @@
      "est": false
     }
    ],
-   "last_close": 61.93,
-   "close_date": "2026-12-08",
-   "avg_vol": 774616,
+   "last_close": 60.9,
+   "close_date": "2026-12-09",
+   "avg_vol": 771027,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7132,9 +7212,9 @@
      "est": false
     }
    ],
-   "last_close": 193.98,
-   "close_date": "2026-12-08",
-   "avg_vol": 259396,
+   "last_close": 194.49,
+   "close_date": "2026-12-09",
+   "avg_vol": 257182,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7179,9 +7259,9 @@
      "est": false
     }
    ],
-   "last_close": 389.15,
-   "close_date": "2026-12-08",
-   "avg_vol": 96400,
+   "last_close": 380.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 96916,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7227,8 +7307,8 @@
     }
    ],
    "last_close": 19.5,
-   "close_date": "2026-12-08",
-   "avg_vol": 13200,
+   "close_date": "2026-12-09",
+   "avg_vol": 13333,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7320,9 +7400,9 @@
      "est": false
     }
    ],
-   "last_close": 388.85,
-   "close_date": "2026-12-08",
-   "avg_vol": 99813,
+   "last_close": 378.45,
+   "close_date": "2026-12-09",
+   "avg_vol": 99066,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7367,9 +7447,9 @@
      "est": false
     }
    ],
-   "last_close": 366.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 33200,
+   "last_close": 370.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 33440,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7414,9 +7494,9 @@
      "est": false
     }
    ],
-   "last_close": 180.85,
-   "close_date": "2026-12-08",
-   "avg_vol": 50533,
+   "last_close": 186.65,
+   "close_date": "2026-12-09",
+   "avg_vol": 46266,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7461,9 +7541,9 @@
      "est": false
     }
    ],
-   "last_close": 30.3,
-   "close_date": "2026-12-08",
-   "avg_vol": 12900,
+   "last_close": 30.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 12800,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7509,8 +7589,8 @@
     }
    ],
    "last_close": 490.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 8120,
+   "close_date": "2026-12-09",
+   "avg_vol": 8000,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7555,8 +7635,8 @@
      "est": false
     }
    ],
-   "last_close": 287.0,
-   "close_date": "2026-12-08",
+   "last_close": 294.0,
+   "close_date": "2026-12-09",
    "avg_vol": 12080,
    "issue_px": null,
    "chg_from_issue_pct": null
@@ -7595,9 +7675,9 @@
      "est": false
     }
    ],
-   "last_close": 320.95,
-   "close_date": "2026-12-08",
-   "avg_vol": 1120544,
+   "last_close": 321.6,
+   "close_date": "2026-12-09",
+   "avg_vol": 1099599,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7642,9 +7722,9 @@
      "est": false
     }
    ],
-   "last_close": 251.4,
-   "close_date": "2026-12-08",
-   "avg_vol": 51893,
+   "last_close": 257.95,
+   "close_date": "2026-12-09",
+   "avg_vol": 50000,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7689,9 +7769,9 @@
      "est": false
     }
    ],
-   "last_close": 113.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 25280,
+   "last_close": 116.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 24600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7729,9 +7809,9 @@
      "est": false
     }
    ],
-   "last_close": 137.15,
-   "close_date": "2026-12-08",
-   "avg_vol": 360088,
+   "last_close": 146.67,
+   "close_date": "2026-12-09",
+   "avg_vol": 365728,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7776,9 +7856,9 @@
      "est": false
     }
    ],
-   "last_close": 66.9,
-   "close_date": "2026-12-08",
-   "avg_vol": 24266,
+   "last_close": 66.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 24586,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7823,9 +7903,9 @@
      "est": false
     }
    ],
-   "last_close": 100.5,
-   "close_date": "2026-12-08",
-   "avg_vol": 59640,
+   "last_close": 97.51,
+   "close_date": "2026-12-09",
+   "avg_vol": 61680,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7870,9 +7950,9 @@
      "est": false
     }
    ],
-   "last_close": 900.4,
-   "close_date": "2026-12-08",
-   "avg_vol": 48168,
+   "last_close": 902.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 39724,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7917,9 +7997,9 @@
      "est": false
     }
    ],
-   "last_close": 348.7,
-   "close_date": "2026-12-08",
-   "avg_vol": 11940,
+   "last_close": 357.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 12020,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7957,9 +8037,9 @@
      "est": false
     }
    ],
-   "last_close": 473.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 150486,
+   "last_close": 475.2,
+   "close_date": "2026-12-09",
+   "avg_vol": 146216,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7997,9 +8077,9 @@
      "est": false
     }
    ],
-   "last_close": 476.95,
-   "close_date": "2026-12-08",
-   "avg_vol": 118285,
+   "last_close": 472.95,
+   "close_date": "2026-12-09",
+   "avg_vol": 123991,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8037,9 +8117,9 @@
      "est": false
     }
    ],
-   "last_close": 263.06,
-   "close_date": "2026-12-08",
-   "avg_vol": 739734,
+   "last_close": 272.25,
+   "close_date": "2026-12-09",
+   "avg_vol": 809583,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8084,9 +8164,9 @@
      "est": false
     }
    ],
-   "last_close": 449.55,
-   "close_date": "2026-12-08",
-   "avg_vol": 72760,
+   "last_close": 444.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 74186,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8124,9 +8204,9 @@
      "est": false
     }
    ],
-   "last_close": 203.46,
-   "close_date": "2026-12-08",
-   "avg_vol": 2110470,
+   "last_close": 205.48,
+   "close_date": "2026-12-09",
+   "avg_vol": 2119603,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8171,9 +8251,9 @@
      "est": false
     }
    ],
-   "last_close": 209.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 72616,
+   "last_close": 207.7,
+   "close_date": "2026-12-09",
+   "avg_vol": 72216,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8211,9 +8291,9 @@
      "est": false
     }
    ],
-   "last_close": 499.8,
-   "close_date": "2026-12-08",
-   "avg_vol": 297155,
+   "last_close": 507.65,
+   "close_date": "2026-12-09",
+   "avg_vol": 295155,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8258,9 +8338,9 @@
      "est": false
     }
    ],
-   "last_close": 486.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 32586,
+   "last_close": 489.1,
+   "close_date": "2026-12-09",
+   "avg_vol": 33366,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8298,9 +8378,9 @@
      "est": false
     }
    ],
-   "last_close": 3437.4,
-   "close_date": "2026-12-08",
-   "avg_vol": 108366,
+   "last_close": 3449.6,
+   "close_date": "2026-12-09",
+   "avg_vol": 106687,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8345,9 +8425,9 @@
      "est": false
     }
    ],
-   "last_close": 52.53,
-   "close_date": "2026-12-08",
-   "avg_vol": 11146,
+   "last_close": 51.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 12053,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8392,9 +8472,9 @@
      "est": false
     }
    ],
-   "last_close": 57.35,
-   "close_date": "2026-12-08",
-   "avg_vol": 33706,
+   "last_close": 57.15,
+   "close_date": "2026-12-09",
+   "avg_vol": 27573,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8439,9 +8519,9 @@
      "est": false
     }
    ],
-   "last_close": 546.75,
-   "close_date": "2026-12-08",
-   "avg_vol": 12410,
+   "last_close": 546.7,
+   "close_date": "2026-12-09",
+   "avg_vol": 12220,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8486,9 +8566,9 @@
      "est": false
     }
    ],
-   "last_close": 227.45,
-   "close_date": "2026-12-08",
-   "avg_vol": 45866,
+   "last_close": 223.9,
+   "close_date": "2026-12-09",
+   "avg_vol": 44973,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8533,9 +8613,9 @@
      "est": false
     }
    ],
-   "last_close": 74.5,
-   "close_date": "2026-12-08",
-   "avg_vol": 19100,
+   "last_close": 74.9,
+   "close_date": "2026-12-09",
+   "avg_vol": 20433,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8573,9 +8653,9 @@
      "est": false
     }
    ],
-   "last_close": 585.8,
-   "close_date": "2026-12-08",
-   "avg_vol": 408221,
+   "last_close": 589.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 340584,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8620,9 +8700,9 @@
      "est": false
     }
    ],
-   "last_close": 239.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 30320,
+   "last_close": 233.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 29920,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8660,9 +8740,9 @@
      "est": false
     }
    ],
-   "last_close": 150.5,
-   "close_date": "2026-12-08",
-   "avg_vol": 20766,
+   "last_close": 156.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 20600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8700,9 +8780,9 @@
      "est": false
     }
    ],
-   "last_close": 518.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 444378,
+   "last_close": 512.75,
+   "close_date": "2026-12-09",
+   "avg_vol": 395952,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8747,9 +8827,9 @@
      "est": false
     }
    ],
-   "last_close": 88.75,
-   "close_date": "2026-12-08",
-   "avg_vol": 65900,
+   "last_close": 89.45,
+   "close_date": "2026-12-09",
+   "avg_vol": 62050,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8794,9 +8874,9 @@
      "est": false
     }
    ],
-   "last_close": 105.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 16266,
+   "last_close": 99.75,
+   "close_date": "2026-12-09",
+   "avg_vol": 16373,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8834,9 +8914,9 @@
      "est": false
     }
    ],
-   "last_close": 1274.9,
-   "close_date": "2026-12-08",
-   "avg_vol": 216260,
+   "last_close": 1269.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 215076,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8881,9 +8961,9 @@
      "est": false
     }
    ],
-   "last_close": 35.8,
-   "close_date": "2026-12-07",
-   "avg_vol": 46733,
+   "last_close": 34.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 48333,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8921,9 +9001,9 @@
      "est": false
     }
    ],
-   "last_close": 100.12,
-   "close_date": "2026-12-08",
-   "avg_vol": 319221,
+   "last_close": 97.73,
+   "close_date": "2026-12-09",
+   "avg_vol": 321654,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8968,9 +9048,9 @@
      "est": false
     }
    ],
-   "last_close": 195.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 6800,
+   "last_close": 200.15,
+   "close_date": "2026-12-09",
+   "avg_vol": 7460,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9015,9 +9095,9 @@
      "est": false
     }
    ],
-   "last_close": 120.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 36440,
+   "last_close": 117.35,
+   "close_date": "2026-12-09",
+   "avg_vol": 36480,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9102,9 +9182,9 @@
      "est": false
     }
    ],
-   "last_close": 847.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 1049704,
+   "last_close": 845.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 1059275,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9142,9 +9222,9 @@
      "est": false
     }
    ],
-   "last_close": 128.59,
-   "close_date": "2026-12-08",
-   "avg_vol": 605656,
+   "last_close": 127.07,
+   "close_date": "2026-12-09",
+   "avg_vol": 576002,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9189,9 +9269,9 @@
      "est": false
     }
    ],
-   "last_close": 516.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 3733,
+   "last_close": 536.95,
+   "close_date": "2026-12-09",
+   "avg_vol": 3746,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9236,9 +9316,9 @@
      "est": false
     }
    ],
-   "last_close": 139.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 8746,
+   "last_close": 140.1,
+   "close_date": "2026-12-09",
+   "avg_vol": 8613,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9283,9 +9363,9 @@
      "est": false
     }
    ],
-   "last_close": 228.8,
-   "close_date": "2026-12-08",
-   "avg_vol": 55633,
+   "last_close": 233.8,
+   "close_date": "2026-12-09",
+   "avg_vol": 52950,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9330,9 +9410,9 @@
      "est": false
     }
    ],
-   "last_close": 38.75,
-   "close_date": "2026-12-08",
-   "avg_vol": 47013,
+   "last_close": 39.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 47173,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9377,9 +9457,9 @@
      "est": false
     }
    ],
-   "last_close": 350.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 12650,
+   "last_close": 365.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 15083,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9424,9 +9504,9 @@
      "est": false
     }
    ],
-   "last_close": 51.45,
-   "close_date": "2026-12-08",
-   "avg_vol": 21866,
+   "last_close": 50.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 21666,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9471,9 +9551,9 @@
      "est": false
     }
    ],
-   "last_close": 210.15,
-   "close_date": "2026-12-08",
-   "avg_vol": 43250,
+   "last_close": 211.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 53766,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9518,9 +9598,9 @@
      "est": false
     }
    ],
-   "last_close": 105.45,
-   "close_date": "2026-12-08",
-   "avg_vol": 20166,
+   "last_close": 107.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 20566,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9565,9 +9645,9 @@
      "est": false
     }
    ],
-   "last_close": 185.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 24300,
+   "last_close": 184.05,
+   "close_date": "2026-12-09",
+   "avg_vol": 22740,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9605,9 +9685,9 @@
      "est": false
     }
    ],
-   "last_close": 309.5,
-   "close_date": "2026-12-08",
-   "avg_vol": 4482400,
+   "last_close": 309.95,
+   "close_date": "2026-12-09",
+   "avg_vol": 4400059,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9652,9 +9732,9 @@
      "est": false
     }
    ],
-   "last_close": 186.0,
-   "close_date": "2026-12-08",
-   "avg_vol": 6660,
+   "last_close": 185.0,
+   "close_date": "2026-12-09",
+   "avg_vol": 6540,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9699,9 +9779,9 @@
      "est": false
     }
    ],
-   "last_close": 321.5,
-   "close_date": "2026-12-08",
-   "avg_vol": 87233,
+   "last_close": 345.6,
+   "close_date": "2026-12-09",
+   "avg_vol": 85108,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9739,9 +9819,9 @@
      "est": false
     }
    ],
-   "last_close": 564.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 287578,
+   "last_close": 556.9,
+   "close_date": "2026-12-09",
+   "avg_vol": 283435,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9786,9 +9866,9 @@
      "est": false
     }
    ],
-   "last_close": 124.05,
-   "close_date": "2026-12-08",
-   "avg_vol": 17800,
+   "last_close": 129.5,
+   "close_date": "2026-12-09",
+   "avg_vol": 17200,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9873,9 +9953,9 @@
      "est": false
     }
    ],
-   "last_close": 30.12,
-   "close_date": "2026-12-08",
-   "avg_vol": 5952043,
+   "last_close": 30.04,
+   "close_date": "2026-12-09",
+   "avg_vol": 4011712,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9920,9 +10000,9 @@
      "est": false
     }
    ],
-   "last_close": 115.8,
-   "close_date": "2026-12-08",
-   "avg_vol": 24986,
+   "last_close": 111.3,
+   "close_date": "2026-12-09",
+   "avg_vol": 23893,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10007,9 +10087,9 @@
      "est": false
     }
    ],
-   "last_close": 116.24,
-   "close_date": "2026-12-08",
-   "avg_vol": 79940,
+   "last_close": 116.15,
+   "close_date": "2026-12-09",
+   "avg_vol": 79247,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10054,9 +10134,9 @@
      "est": false
     }
    ],
-   "last_close": 13.75,
-   "close_date": "2026-12-08",
-   "avg_vol": 72166,
+   "last_close": 13.65,
+   "close_date": "2026-12-09",
+   "avg_vol": 72833,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10094,9 +10174,9 @@
      "est": false
     }
    ],
-   "last_close": 1934.2,
-   "close_date": "2026-12-08",
-   "avg_vol": 203604,
+   "last_close": 1955.1,
+   "close_date": "2026-12-09",
+   "avg_vol": 202386,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10134,9 +10214,9 @@
      "est": false
     }
    ],
-   "last_close": 678.4,
-   "close_date": "2026-12-08",
-   "avg_vol": 950069,
+   "last_close": 654.6,
+   "close_date": "2026-12-09",
+   "avg_vol": 982082,
    "issue_px": null,
    "chg_from_issue_pct": null
   }
