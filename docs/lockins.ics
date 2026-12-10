@@ -5,6 +5,20 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:vishwas-refoils-consumer-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:🔓 Vishwas Refoils & Consumer Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/vishwas-refoils-consumer-ipo/3230/
+END:VEVENT
+BEGIN:VEVENT
+UID:encube-ethicals-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:🔓 Encube Ethicals Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/
+END:VEVENT
+BEGIN:VEVENT
 UID:swara-baby-products-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
