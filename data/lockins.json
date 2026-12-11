@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:12:18+05:30",
+ "generated_at": "2026-12-11T22:21:53+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -7,6 +7,111 @@
   2026
  ],
  "records": [
+  {
+   "company": "TMC Transformers (India) Ltd.",
+   "slug": "tmc-transformers-india-ipo",
+   "url": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-07",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1EKW01013",
+   "nse_symbol": "TMCINDIA",
+   "bse_code": 545049,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-07",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Travelstack Tech Ltd.",
+   "slug": "travelstack-tech-ipo",
+   "url": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-07",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE077301021",
+   "nse_symbol": "TRAVELPLUS",
+   "bse_code": 545051,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-07",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Integris Medtech Ltd.",
+   "slug": "integris-medtech-ipo",
+   "url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-07",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE05GT01023",
+   "nse_symbol": "INTEGRIS",
+   "bse_code": 545050,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-07",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
   {
    "company": "Vishwas Refoils & Consumer Ltd.",
    "slug": "vishwas-refoils-consumer-ipo",

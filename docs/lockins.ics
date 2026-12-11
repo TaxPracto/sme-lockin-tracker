@@ -5,6 +5,27 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:tmc-transformers-india-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🔓 TMC Transformers (India) Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/
+END:VEVENT
+BEGIN:VEVENT
+UID:travelstack-tech-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🔓 Travelstack Tech Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/
+END:VEVENT
+BEGIN:VEVENT
+UID:integris-medtech-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🔓 Integris Medtech Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/
+END:VEVENT
+BEGIN:VEVENT
 UID:vishwas-refoils-consumer-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
