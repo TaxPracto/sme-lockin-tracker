@@ -5,6 +5,20 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:gujarat-victory-forging-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🔓 Gujarat Victory Forging Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/
+END:VEVENT
+BEGIN:VEVENT
+UID:shreyas-fabtech-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🔓 Shreyas Fabtech Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/
+END:VEVENT
+BEGIN:VEVENT
 UID:tmc-transformers-india-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
