@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:31:55+05:30",
+ "generated_at": "2026-12-16T02:11:00+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -8,7 +8,112 @@
  ],
  "records": [
   {
-   "company": "Gujarat Victory Forging Ltd.",
+   "company": "Mehta Hitech Industries Ltd.",
+   "slug": "mehta-hitech-ipo",
+   "url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-09",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1FZX01016",
+   "nse_symbol": "MEHTAHITEC",
+   "bse_code": 545055,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-09",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Mother Agri Food Ltd.",
+   "slug": "mother-agri-food-ipo",
+   "url": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-09",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE0ROK01014",
+   "nse_symbol": "",
+   "bse_code": 545054,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-09",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Milestone Gears Ltd.",
+   "slug": "milestone-gears-ipo",
+   "url": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-09",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1V5E01021",
+   "nse_symbol": "MILEGEARS",
+   "bse_code": 545056,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-09",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Gujarat Victory Forgings Ltd.",
    "slug": "gujarat-victory-forging-ipo",
    "url": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
    "category": "Mainboard",

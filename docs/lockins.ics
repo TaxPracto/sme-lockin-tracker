@@ -5,10 +5,31 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:mehta-hitech-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🔓 Mehta Hitech Industries Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/
+END:VEVENT
+BEGIN:VEVENT
+UID:mother-agri-food-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🔓 Mother Agri Food Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/
+END:VEVENT
+BEGIN:VEVENT
+UID:milestone-gears-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🔓 Milestone Gears Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/
+END:VEVENT
+BEGIN:VEVENT
 UID:gujarat-victory-forging-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:🔓 Gujarat Victory Forging Ltd. — 30D anchor unlock
+SUMMARY:🔓 Gujarat Victory Forgings Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/
 END:VEVENT
 BEGIN:VEVENT
