@@ -5,6 +5,27 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:aditya-creative-ornaments-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🔓 Aditya Creative Ornaments Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/
+END:VEVENT
+BEGIN:VEVENT
+UID:incred-holdings-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🔓 InCred Holdings Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/
+END:VEVENT
+BEGIN:VEVENT
+UID:veritas-finance-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🔓 Veritas Finance Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/
+END:VEVENT
+BEGIN:VEVENT
 UID:mehta-hitech-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110

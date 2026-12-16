@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:11:00+05:30",
+ "generated_at": "2026-12-16T18:13:05+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -7,6 +7,111 @@
   2026
  ],
  "records": [
+  {
+   "company": "Aditya Creative Ornaments Ltd.",
+   "slug": "aditya-creative-ornaments-ipo",
+   "url": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-13",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1V0J01013",
+   "nse_symbol": "ACOL",
+   "bse_code": "",
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-13",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "InCred Holdings Ltd.",
+   "slug": "incred-holdings-ipo",
+   "url": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-12",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE732W01014",
+   "nse_symbol": "INCRDFIN",
+   "bse_code": 545063,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-12",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Veritas Finance Ltd.",
+   "slug": "veritas-finance-ipo",
+   "url": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-12",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE448U01011",
+   "nse_symbol": "VERITASFIN",
+   "bse_code": 545062,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-12",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
   {
    "company": "Mehta Hitech Industries Ltd.",
    "slug": "mehta-hitech-ipo",
