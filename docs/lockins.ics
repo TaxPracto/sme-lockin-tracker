@@ -5,6 +5,20 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:social-worth-technologies-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🔓 Social Worth Technologies Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/
+END:VEVENT
+BEGIN:VEVENT
+UID:lalbaba-engineering-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🔓 Lalbaba Engineering Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/
+END:VEVENT
+BEGIN:VEVENT
 UID:aditya-creative-ornaments-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
