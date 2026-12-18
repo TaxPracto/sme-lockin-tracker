@@ -5,6 +5,20 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:atomberg-technologies-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🔓 Atomberg Technologies Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/
+END:VEVENT
+BEGIN:VEVENT
+UID:oyo-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🔓 Oravel Stays Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/oyo-ipo/2843/
+END:VEVENT
+BEGIN:VEVENT
 UID:social-worth-technologies-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
