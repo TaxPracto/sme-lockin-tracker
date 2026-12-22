@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:07:36+05:30",
+ "generated_at": "2026-12-22T13:15:34+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -7,6 +7,46 @@
   2026
  ],
  "records": [
+  {
+   "company": "Alps Digital Devices Ltd.",
+   "slug": "alps-digital-devices-ipo",
+   "url": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-17",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1XFU01025",
+   "nse_symbol": "ADD",
+   "bse_code": "",
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-17",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": null,
+   "close_date": null,
+   "avg_vol": null,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
   {
    "company": "Atomberg Technologies Ltd.",
    "slug": "atomberg-technologies-ipo",
@@ -41,9 +81,9 @@
      "est": false
     }
    ],
-   "last_close": 178.07,
-   "close_date": "2026-12-18",
-   "avg_vol": 148009580,
+   "last_close": 171.31,
+   "close_date": "2026-12-21",
+   "avg_vol": 94611014,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -81,9 +121,9 @@
      "est": false
     }
    ],
-   "last_close": 14.68,
-   "close_date": "2026-12-18",
-   "avg_vol": 1890517846,
+   "last_close": 15.1,
+   "close_date": "2026-12-21",
+   "avg_vol": 1313212770,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -121,9 +161,9 @@
      "est": false
     }
    ],
-   "last_close": 191.24,
-   "close_date": "2026-12-18",
-   "avg_vol": 32958885,
+   "last_close": 197.74,
+   "close_date": "2026-12-21",
+   "avg_vol": 24666147,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -161,9 +201,9 @@
      "est": false
     }
    ],
-   "last_close": 509.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 15995672,
+   "last_close": 492.6,
+   "close_date": "2026-12-21",
+   "avg_vol": 11211710,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -201,9 +241,9 @@
      "est": false
     }
    ],
-   "last_close": 97.65,
-   "close_date": "2026-12-18",
-   "avg_vol": 655600,
+   "last_close": 98.6,
+   "close_date": "2026-12-21",
+   "avg_vol": 521700,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -241,9 +281,9 @@
      "est": false
     }
    ],
-   "last_close": 147.19,
-   "close_date": "2026-12-18",
-   "avg_vol": 72549553,
+   "last_close": 148.26,
+   "close_date": "2026-12-21",
+   "avg_vol": 56575471,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -281,9 +321,9 @@
      "est": false
     }
    ],
-   "last_close": 305.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 2622024,
+   "last_close": 304.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 2025709,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -321,9 +361,9 @@
      "est": false
     }
    ],
-   "last_close": 242.89,
-   "close_date": "2026-12-18",
-   "avg_vol": 1032835,
+   "last_close": 230.75,
+   "close_date": "2026-12-21",
+   "avg_vol": 939990,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -361,9 +401,9 @@
      "est": false
     }
    ],
-   "last_close": 54.45,
-   "close_date": "2026-12-18",
-   "avg_vol": 1233000,
+   "last_close": 51.73,
+   "close_date": "2026-12-21",
+   "avg_vol": 1008600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -401,9 +441,9 @@
      "est": false
     }
    ],
-   "last_close": 229.41,
-   "close_date": "2026-12-18",
-   "avg_vol": 4609229,
+   "last_close": 229.92,
+   "close_date": "2026-12-21",
+   "avg_vol": 3824595,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -441,9 +481,9 @@
      "est": false
     }
    ],
-   "last_close": 163.84,
-   "close_date": "2026-12-18",
-   "avg_vol": 9069689,
+   "last_close": 164.4,
+   "close_date": "2026-12-21",
+   "avg_vol": 8995201,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -481,9 +521,9 @@
      "est": false
     }
    ],
-   "last_close": 78.05,
-   "close_date": "2026-12-18",
-   "avg_vol": 713600,
+   "last_close": 75.8,
+   "close_date": "2026-12-21",
+   "avg_vol": 599666,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -521,9 +561,9 @@
      "est": false
     }
    ],
-   "last_close": 775.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 1832746,
+   "last_close": 782.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 1594101,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -561,9 +601,9 @@
      "est": false
     }
    ],
-   "last_close": 165.96,
-   "close_date": "2026-12-18",
-   "avg_vol": 3616114,
+   "last_close": 168.19,
+   "close_date": "2026-12-21",
+   "avg_vol": 3216462,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -601,9 +641,9 @@
      "est": false
     }
    ],
-   "last_close": 485.85,
-   "close_date": "2026-12-18",
-   "avg_vol": 3589442,
+   "last_close": 508.9,
+   "close_date": "2026-12-21",
+   "avg_vol": 3248136,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -641,9 +681,9 @@
      "est": false
     }
    ],
-   "last_close": 135.06,
-   "close_date": "2026-12-18",
-   "avg_vol": 252114,
+   "last_close": 137.51,
+   "close_date": "2026-12-21",
+   "avg_vol": 266400,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -681,9 +721,9 @@
      "est": false
     }
    ],
-   "last_close": 994.35,
-   "close_date": "2026-12-18",
-   "avg_vol": 12509998,
+   "last_close": 1004.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 11509469,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -721,9 +761,9 @@
      "est": false
     }
    ],
-   "last_close": 87.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 3123106,
+   "last_close": 89.43,
+   "close_date": "2026-12-21",
+   "avg_vol": 2864594,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -761,9 +801,9 @@
      "est": false
     }
    ],
-   "last_close": 82.88,
-   "close_date": "2026-12-18",
-   "avg_vol": 3048803,
+   "last_close": 87.01,
+   "close_date": "2026-12-21",
+   "avg_vol": 2812704,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -801,9 +841,9 @@
      "est": false
     }
    ],
-   "last_close": 146.26,
-   "close_date": "2026-12-18",
-   "avg_vol": 603333,
+   "last_close": 139.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 572838,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -841,9 +881,9 @@
      "est": false
     }
    ],
-   "last_close": 224.4,
-   "close_date": "2026-12-18",
-   "avg_vol": 288977,
+   "last_close": 221.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 261600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -881,9 +921,9 @@
      "est": false
     }
    ],
-   "last_close": 190.14,
-   "close_date": "2026-12-18",
-   "avg_vol": 1488261,
+   "last_close": 183.78,
+   "close_date": "2026-12-21",
+   "avg_vol": 1377990,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -894,7 +934,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-12-25",
+   "d30": "2026-12-26",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -914,16 +954,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-12-25",
+     "d": "2026-12-26",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 233.3,
-   "close_date": "2026-12-18",
-   "avg_vol": 317550,
+   "last_close": 226.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 299647,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -961,9 +1001,9 @@
      "est": false
     }
    ],
-   "last_close": 135.06,
-   "close_date": "2026-12-18",
-   "avg_vol": 17792675,
+   "last_close": 135.55,
+   "close_date": "2026-12-21",
+   "avg_vol": 17144596,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1001,9 +1041,9 @@
      "est": false
     }
    ],
-   "last_close": 227.27,
-   "close_date": "2026-12-18",
-   "avg_vol": 1633230,
+   "last_close": 219.18,
+   "close_date": "2026-12-21",
+   "avg_vol": 1551308,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1041,9 +1081,9 @@
      "est": false
     }
    ],
-   "last_close": 261.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 80731,
+   "last_close": 264.3,
+   "close_date": "2026-12-21",
+   "avg_vol": 78420,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1081,9 +1121,9 @@
      "est": false
     }
    ],
-   "last_close": 105.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 138289,
+   "last_close": 105.3,
+   "close_date": "2026-12-21",
+   "avg_vol": 136280,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1121,9 +1161,9 @@
      "est": false
     }
    ],
-   "last_close": 154.4,
-   "close_date": "2026-12-18",
-   "avg_vol": 182813,
+   "last_close": 147.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 179600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1161,9 +1201,9 @@
      "est": false
     }
    ],
-   "last_close": 338.65,
-   "close_date": "2026-12-18",
-   "avg_vol": 221351,
+   "last_close": 354.75,
+   "close_date": "2026-12-21",
+   "avg_vol": 216426,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1201,9 +1241,9 @@
      "est": false
     }
    ],
-   "last_close": 82.06,
-   "close_date": "2026-12-18",
-   "avg_vol": 1113200,
+   "last_close": 82.36,
+   "close_date": "2026-12-21",
+   "avg_vol": 863203,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1241,9 +1281,9 @@
      "est": false
     }
    ],
-   "last_close": 106.8,
-   "close_date": "2026-12-18",
-   "avg_vol": 130186,
+   "last_close": 106.5,
+   "close_date": "2026-12-21",
+   "avg_vol": 110346,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1281,9 +1321,9 @@
      "est": false
     }
    ],
-   "last_close": 162.98,
-   "close_date": "2026-12-18",
-   "avg_vol": 1236567,
+   "last_close": 166.66,
+   "close_date": "2026-12-21",
+   "avg_vol": 1156988,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1321,9 +1361,9 @@
      "est": false
     }
    ],
-   "last_close": 219.75,
-   "close_date": "2026-12-18",
-   "avg_vol": 167380,
+   "last_close": 214.9,
+   "close_date": "2026-12-21",
+   "avg_vol": 138600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1361,49 +1401,9 @@
      "est": false
     }
    ],
-   "last_close": 331.55,
-   "close_date": "2026-12-18",
-   "avg_vol": 9930812,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "SFC Environmental Technologies Ltd.",
-   "slug": "sfc-environmental-technologies-ipo",
-   "url": "https://www.chittorgarh.com/ipo/sfc-environmental-technologies-ipo/2070/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-11-28",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE0PKN01028",
-   "nse_symbol": "SFCTECH",
-   "bse_code": 545009,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-11-28",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 463.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 1320321,
+   "last_close": 334.4,
+   "close_date": "2026-12-21",
+   "avg_vol": 9325940,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1441,9 +1441,9 @@
      "est": false
     }
    ],
-   "last_close": 1868.1,
-   "close_date": "2026-12-18",
-   "avg_vol": 155740,
+   "last_close": 1865.7,
+   "close_date": "2026-12-21",
+   "avg_vol": 148631,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1481,9 +1481,9 @@
      "est": false
     }
    ],
-   "last_close": 68.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 33200,
+   "last_close": 68.94,
+   "close_date": "2026-12-21",
+   "avg_vol": 29480,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1521,9 +1521,9 @@
      "est": false
     }
    ],
-   "last_close": 1385.7,
-   "close_date": "2026-12-18",
-   "avg_vol": 4261066,
+   "last_close": 1373.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 4188329,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1561,9 +1561,9 @@
      "est": false
     }
    ],
-   "last_close": 923.25,
-   "close_date": "2026-12-18",
-   "avg_vol": 592883,
+   "last_close": 901.5,
+   "close_date": "2026-12-21",
+   "avg_vol": 568152,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1601,9 +1601,9 @@
      "est": false
     }
    ],
-   "last_close": 1617.3,
-   "close_date": "2026-12-18",
-   "avg_vol": 1927909,
+   "last_close": 1727.4,
+   "close_date": "2026-12-21",
+   "avg_vol": 1652458,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1641,9 +1641,9 @@
      "est": false
     }
    ],
-   "last_close": 240.86,
-   "close_date": "2026-12-18",
-   "avg_vol": 7710733,
+   "last_close": 244.98,
+   "close_date": "2026-12-21",
+   "avg_vol": 7697746,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1681,9 +1681,9 @@
      "est": false
     }
    ],
-   "last_close": 200.8,
-   "close_date": "2026-12-18",
-   "avg_vol": 48213,
+   "last_close": 195.05,
+   "close_date": "2026-12-21",
+   "avg_vol": 48053,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1721,9 +1721,9 @@
      "est": false
     }
    ],
-   "last_close": 725.4,
-   "close_date": "2026-12-18",
-   "avg_vol": 819703,
+   "last_close": 721.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 814609,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1761,9 +1761,9 @@
      "est": false
     }
    ],
-   "last_close": 530.75,
-   "close_date": "2026-12-18",
-   "avg_vol": 691237,
+   "last_close": 576.8,
+   "close_date": "2026-12-21",
+   "avg_vol": 724143,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1801,9 +1801,9 @@
      "est": false
     }
    ],
-   "last_close": 98.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 88640,
+   "last_close": 94.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 86960,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1841,9 +1841,9 @@
      "est": false
     }
    ],
-   "last_close": 277.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 295775,
+   "last_close": 269.85,
+   "close_date": "2026-12-21",
+   "avg_vol": 291762,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1881,9 +1881,9 @@
      "est": false
     }
    ],
-   "last_close": 47.45,
-   "close_date": "2026-12-18",
-   "avg_vol": 65733,
+   "last_close": 47.3,
+   "close_date": "2026-12-21",
+   "avg_vol": 54466,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1921,9 +1921,9 @@
      "est": false
     }
    ],
-   "last_close": 314.95,
-   "close_date": "2026-12-18",
-   "avg_vol": 706351,
+   "last_close": 304.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 697584,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -1966,9 +1966,9 @@
      "est": false
     }
    ],
-   "last_close": 40.71,
-   "close_date": "2026-12-18",
-   "avg_vol": 61333,
+   "last_close": 41.04,
+   "close_date": "2026-12-21",
+   "avg_vol": 61800,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2011,9 +2011,9 @@
      "est": false
     }
    ],
-   "last_close": 138.8,
-   "close_date": "2026-12-18",
-   "avg_vol": 80500,
+   "last_close": 139.3,
+   "close_date": "2026-12-21",
+   "avg_vol": 81080,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2056,9 +2056,9 @@
      "est": false
     }
    ],
-   "last_close": 70.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 39573,
+   "last_close": 68.1,
+   "close_date": "2026-12-21",
+   "avg_vol": 38080,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2101,9 +2101,9 @@
      "est": false
     }
    ],
-   "last_close": 92.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 18540,
+   "last_close": 101.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 19460,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2146,9 +2146,9 @@
      "est": false
     }
    ],
-   "last_close": 47.2,
-   "close_date": "2026-12-18",
-   "avg_vol": 24066,
+   "last_close": 48.99,
+   "close_date": "2026-12-21",
+   "avg_vol": 20800,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2191,9 +2191,9 @@
      "est": false
     }
    ],
-   "last_close": 627.05,
-   "close_date": "2026-12-18",
-   "avg_vol": 20080,
+   "last_close": 614.55,
+   "close_date": "2026-12-21",
+   "avg_vol": 19160,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2236,9 +2236,54 @@
      "est": false
     }
    ],
-   "last_close": 107.1,
-   "close_date": "2026-12-18",
-   "avg_vol": 50773,
+   "last_close": 98.15,
+   "close_date": "2026-12-21",
+   "avg_vol": 50506,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "Himalayan Solar Ltd.",
+   "slug": "himalayan-solar-ipo",
+   "url": "https://www.chittorgarh.com/ipo/himalayan-solar-ipo/2716/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-31",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1B7I01014",
+   "nse_symbol": "HIMALAYAN",
+   "bse_code": "",
+   "pre_shares": 16218899,
+   "post_shares": 22109699,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": "2026-10-05",
+   "anchor_names": [],
+   "lm": [
+    [
+     147,
+     "Finshore Management Services Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-31",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 56.8,
+   "close_date": "2026-12-21",
+   "avg_vol": 37200,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2281,9 +2326,9 @@
      "est": false
     }
    ],
-   "last_close": 111.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 31680,
+   "last_close": 109.3,
+   "close_date": "2026-12-21",
+   "avg_vol": 29640,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2321,9 +2366,9 @@
      "est": false
     }
    ],
-   "last_close": 102.02,
-   "close_date": "2026-12-18",
-   "avg_vol": 482174,
+   "last_close": 102.12,
+   "close_date": "2026-12-21",
+   "avg_vol": 466880,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2361,54 +2406,9 @@
      "est": false
     }
    ],
-   "last_close": 131.33,
-   "close_date": "2026-12-18",
-   "avg_vol": 33614,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "Himalayan Solar Ltd.",
-   "slug": "himalayan-solar-ipo",
-   "url": "https://www.chittorgarh.com/ipo/himalayan-solar-ipo/2716/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-30",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1B7I01014",
-   "nse_symbol": "HIMALAYAN",
-   "bse_code": "",
-   "pre_shares": 16218899,
-   "post_shares": 22109699,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": "2026-10-05",
-   "anchor_names": [],
-   "lm": [
-    [
-     147,
-     "Finshore Management Services Ltd"
-    ]
-   ],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-30",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 58.7,
-   "close_date": "2026-12-18",
-   "avg_vol": 36800,
+   "last_close": 130.01,
+   "close_date": "2026-12-21",
+   "avg_vol": 32929,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2451,9 +2451,9 @@
      "est": false
     }
    ],
-   "last_close": 195.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 32920,
+   "last_close": 204.65,
+   "close_date": "2026-12-21",
+   "avg_vol": 33120,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2491,9 +2491,9 @@
      "est": false
     }
    ],
-   "last_close": 16.38,
-   "close_date": "2026-12-18",
-   "avg_vol": 2185203,
+   "last_close": 15.85,
+   "close_date": "2026-12-21",
+   "avg_vol": 2053922,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2531,9 +2531,9 @@
      "est": false
     }
    ],
-   "last_close": 350.55,
-   "close_date": "2026-12-18",
-   "avg_vol": 369814,
+   "last_close": 350.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 366452,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2571,9 +2571,9 @@
      "est": false
     }
    ],
-   "last_close": 105.47,
-   "close_date": "2026-12-18",
-   "avg_vol": 883740,
+   "last_close": 103.82,
+   "close_date": "2026-12-21",
+   "avg_vol": 832607,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2611,9 +2611,9 @@
      "est": false
     }
    ],
-   "last_close": 277.34,
-   "close_date": "2026-12-18",
-   "avg_vol": 161520,
+   "last_close": 279.93,
+   "close_date": "2026-12-21",
+   "avg_vol": 176323,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2656,9 +2656,9 @@
      "est": false
     }
    ],
-   "last_close": 110.0,
-   "close_date": "2026-12-14",
-   "avg_vol": 45230,
+   "last_close": 115.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 43592,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2696,9 +2696,9 @@
      "est": false
     }
    ],
-   "last_close": 48.98,
-   "close_date": "2026-12-18",
-   "avg_vol": 39772683,
+   "last_close": 47.68,
+   "close_date": "2026-12-21",
+   "avg_vol": 33834932,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2741,9 +2741,9 @@
      "est": false
     }
    ],
-   "last_close": 112.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 30200,
+   "last_close": 112.35,
+   "close_date": "2026-12-21",
+   "avg_vol": 33066,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2781,9 +2781,9 @@
      "est": false
     }
    ],
-   "last_close": 570.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 1610611,
+   "last_close": 573.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 1620511,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2826,9 +2826,9 @@
      "est": false
     }
    ],
-   "last_close": 91.62,
-   "close_date": "2026-12-18",
-   "avg_vol": 26986,
+   "last_close": 94.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 28480,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2871,9 +2871,9 @@
      "est": false
     }
    ],
-   "last_close": 114.05,
-   "close_date": "2026-12-18",
-   "avg_vol": 17520,
+   "last_close": 114.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 14000,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2911,9 +2911,9 @@
      "est": false
     }
    ],
-   "last_close": 349.3,
-   "close_date": "2026-12-18",
-   "avg_vol": 506215,
+   "last_close": 337.15,
+   "close_date": "2026-12-21",
+   "avg_vol": 504263,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2951,9 +2951,9 @@
      "est": false
     }
    ],
-   "last_close": 158.18,
-   "close_date": "2026-12-18",
-   "avg_vol": 493399,
+   "last_close": 154.37,
+   "close_date": "2026-12-21",
+   "avg_vol": 487937,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -2991,9 +2991,9 @@
      "est": false
     }
    ],
-   "last_close": 300.65,
-   "close_date": "2026-12-18",
-   "avg_vol": 368381,
+   "last_close": 299.5,
+   "close_date": "2026-12-21",
+   "avg_vol": 350304,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3031,9 +3031,9 @@
      "est": false
     }
    ],
-   "last_close": 191.28,
-   "close_date": "2026-12-18",
-   "avg_vol": 149369,
+   "last_close": 187.47,
+   "close_date": "2026-12-21",
+   "avg_vol": 144690,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3076,9 +3076,9 @@
      "est": false
     }
    ],
-   "last_close": 155.6,
-   "close_date": "2026-12-18",
-   "avg_vol": 67240,
+   "last_close": 153.35,
+   "close_date": "2026-12-21",
+   "avg_vol": 57560,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3206,9 +3206,9 @@
      "est": false
     }
    ],
-   "last_close": 139.55,
-   "close_date": "2026-12-18",
-   "avg_vol": 785823,
+   "last_close": 136.99,
+   "close_date": "2026-12-21",
+   "avg_vol": 799154,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3251,54 +3251,9 @@
      "est": false
     }
    ],
-   "last_close": 116.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 31720,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "Axiom Gas Engineering Ltd.",
-   "slug": "axiom-gas-engineering-ipo",
-   "url": "https://www.chittorgarh.com/ipo/axiom-gas-engineering-ipo/2193/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-23",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE16J201028",
-   "nse_symbol": "AXIOMGAS",
-   "bse_code": "",
-   "pre_shares": 25946000,
-   "post_shares": 35344000,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": "2026-09-25",
-   "anchor_names": [],
-   "lm": [
-    [
-     427,
-     "SKI Capital Services Ltd"
-    ]
-   ],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-23",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 41.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 66466,
+   "last_close": 116.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 29920,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3309,7 +3264,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-10-22",
+   "d30": "2026-10-23",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -3334,23 +3289,23 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-10-22",
+     "d": "2026-10-23",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 249.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 76320,
+   "last_close": 242.35,
+   "close_date": "2026-12-21",
+   "avg_vol": 75560,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
   {
-   "company": "Kheria Autocomp Ltd.",
-   "slug": "kheria-autocomp-ipo",
-   "url": "https://www.chittorgarh.com/ipo/kheria-autocomp-ipo/2760/",
+   "company": "Axiom Gas Engineering Ltd.",
+   "slug": "axiom-gas-engineering-ipo",
+   "url": "https://www.chittorgarh.com/ipo/axiom-gas-engineering-ipo/2193/",
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
@@ -3359,19 +3314,19 @@
    "anchor_shares": null,
    "anchor_investment_cr": null,
    "pct_of_issue": null,
-   "isin": "INE0HOL01013",
-   "nse_symbol": "KHERIAAUTO",
+   "isin": "INE16J201028",
+   "nse_symbol": "AXIOMGAS",
    "bse_code": "",
-   "pre_shares": 11250000,
-   "post_shares": 15848400,
+   "pre_shares": 25946000,
+   "post_shares": 35344000,
    "prom_pre_pct": null,
    "prom_post_pct": null,
-   "listing_date": "2026-09-24",
+   "listing_date": "2026-09-25",
    "anchor_names": [],
    "lm": [
     [
-     120,
-     "SMC Capitals Ltd"
+     427,
+     "SKI Capital Services Ltd"
     ]
    ],
    "nonprom_pre_shares": null,
@@ -3386,9 +3341,9 @@
      "est": false
     }
    ],
-   "last_close": 91.3,
-   "close_date": "2026-12-18",
-   "avg_vol": 16440,
+   "last_close": 40.6,
+   "close_date": "2026-12-21",
+   "avg_vol": 65600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3426,9 +3381,9 @@
      "est": false
     }
    ],
-   "last_close": 2692.85,
-   "close_date": "2026-12-18",
-   "avg_vol": 6019842,
+   "last_close": 2621.8,
+   "close_date": "2026-12-21",
+   "avg_vol": 6078276,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3466,9 +3421,54 @@
      "est": false
     }
    ],
-   "last_close": 134.03,
-   "close_date": "2026-12-18",
-   "avg_vol": 526827,
+   "last_close": 127.88,
+   "close_date": "2026-12-21",
+   "avg_vol": 515735,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "Kheria Autocomp Ltd.",
+   "slug": "kheria-autocomp-ipo",
+   "url": "https://www.chittorgarh.com/ipo/kheria-autocomp-ipo/2760/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-21",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE0HOL01013",
+   "nse_symbol": "KHERIAAUTO",
+   "bse_code": "",
+   "pre_shares": 11250000,
+   "post_shares": 15848400,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": "2026-09-24",
+   "anchor_names": [],
+   "lm": [
+    [
+     120,
+     "SMC Capitals Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-21",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 91.95,
+   "close_date": "2026-12-21",
+   "avg_vol": 11960,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3506,9 +3506,9 @@
      "est": false
     }
    ],
-   "last_close": 634.05,
-   "close_date": "2026-12-18",
-   "avg_vol": 683354,
+   "last_close": 619.85,
+   "close_date": "2026-12-21",
+   "avg_vol": 675468,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3546,9 +3546,9 @@
      "est": false
     }
    ],
-   "last_close": 155.86,
-   "close_date": "2026-12-18",
-   "avg_vol": 98091,
+   "last_close": 155.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 107702,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3586,9 +3586,9 @@
      "est": false
     }
    ],
-   "last_close": 110.26,
-   "close_date": "2026-12-18",
-   "avg_vol": 4383512,
+   "last_close": 104.48,
+   "close_date": "2026-12-21",
+   "avg_vol": 4276150,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3631,9 +3631,9 @@
      "est": false
     }
    ],
-   "last_close": 42.17,
-   "close_date": "2026-12-18",
-   "avg_vol": 9133,
+   "last_close": 42.75,
+   "close_date": "2026-12-21",
+   "avg_vol": 7400,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3676,9 +3676,9 @@
      "est": false
     }
    ],
-   "last_close": 253.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 74620,
+   "last_close": 246.1,
+   "close_date": "2026-12-21",
+   "avg_vol": 62440,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3721,9 +3721,9 @@
      "est": false
     }
    ],
-   "last_close": 100.1,
-   "close_date": "2026-12-18",
-   "avg_vol": 64720,
+   "last_close": 99.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 63600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3766,9 +3766,9 @@
      "est": false
     }
    ],
-   "last_close": 44.64,
-   "close_date": "2026-12-18",
-   "avg_vol": 13066,
+   "last_close": 41.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 12426,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3806,9 +3806,9 @@
      "est": false
     }
    ],
-   "last_close": 45.14,
-   "close_date": "2026-12-18",
-   "avg_vol": 252262,
+   "last_close": 43.87,
+   "close_date": "2026-12-21",
+   "avg_vol": 237529,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3851,94 +3851,9 @@
      "est": false
     }
    ],
-   "last_close": 84.67,
-   "close_date": "2026-12-17",
-   "avg_vol": 25386,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "Veegaland Developers Ltd.",
-   "slug": "veegaland-developers-ipo",
-   "url": "https://www.chittorgarh.com/ipo/veegaland-developers-ipo/2834/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-16",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1JTV01015",
-   "nse_symbol": "VEEGALAND",
-   "bse_code": 544923,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-16",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 142.18,
-   "close_date": "2026-12-18",
-   "avg_vol": 3200322,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "Raksan Transformers Ltd.",
-   "slug": "raksan-transformers-ipo",
-   "url": "https://www.chittorgarh.com/ipo/raksan-transformers-ipo/2767/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-16",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1S7M01017",
-   "nse_symbol": "",
-   "bse_code": 544924,
-   "pre_shares": 16480600,
-   "post_shares": 20893400,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": "2026-09-18",
-   "anchor_names": [],
-   "lm": [
-    [
-     76,
-     "Hem Securities Ltd"
-    ]
-   ],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-16",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 166.95,
-   "close_date": "2026-12-18",
-   "avg_vol": 64400,
+   "last_close": 86.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 23360,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -3949,7 +3864,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-10-15",
+   "d30": "2026-10-16",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -3974,6 +3889,46 @@
    "events": [
     {
      "t": "A30",
+     "d": "2026-10-16",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 63.95,
+   "close_date": "2026-12-21",
+   "avg_vol": 28053,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "Veegaland Developers Ltd.",
+   "slug": "veegaland-developers-ipo",
+   "url": "https://www.chittorgarh.com/ipo/veegaland-developers-ipo/2834/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-15",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1JTV01015",
+   "nse_symbol": "VEEGALAND",
+   "bse_code": 544923,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
      "d": "2026-10-15",
      "sh": null,
      "pct": null,
@@ -3981,9 +3936,54 @@
      "est": false
     }
    ],
-   "last_close": 61.64,
-   "close_date": "2026-12-18",
-   "avg_vol": 29546,
+   "last_close": 142.19,
+   "close_date": "2026-12-21",
+   "avg_vol": 3143286,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "Raksan Transformers Ltd.",
+   "slug": "raksan-transformers-ipo",
+   "url": "https://www.chittorgarh.com/ipo/raksan-transformers-ipo/2767/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-15",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1S7M01017",
+   "nse_symbol": "",
+   "bse_code": 544924,
+   "pre_shares": 16480600,
+   "post_shares": 20893400,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": "2026-09-18",
+   "anchor_names": [],
+   "lm": [
+    [
+     76,
+     "Hem Securities Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-15",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 166.5,
+   "close_date": "2026-12-21",
+   "avg_vol": 70093,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4021,9 +4021,9 @@
      "est": false
     }
    ],
-   "last_close": 615.1,
-   "close_date": "2026-12-18",
-   "avg_vol": 1203882,
+   "last_close": 604.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 1176566,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4061,9 +4061,9 @@
      "est": false
     }
    ],
-   "last_close": 119.63,
-   "close_date": "2026-12-18",
-   "avg_vol": 537808,
+   "last_close": 117.45,
+   "close_date": "2026-12-21",
+   "avg_vol": 553900,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4101,9 +4101,9 @@
      "est": false
     }
    ],
-   "last_close": 299.35,
-   "close_date": "2026-12-18",
-   "avg_vol": 314675,
+   "last_close": 295.85,
+   "close_date": "2026-12-21",
+   "avg_vol": 301852,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4141,9 +4141,9 @@
      "est": false
     }
    ],
-   "last_close": 153.43,
-   "close_date": "2026-12-18",
-   "avg_vol": 1623993,
+   "last_close": 148.35,
+   "close_date": "2026-12-21",
+   "avg_vol": 1604077,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4181,9 +4181,9 @@
      "est": false
     }
    ],
-   "last_close": 118.71,
-   "close_date": "2026-12-18",
-   "avg_vol": 266396,
+   "last_close": 118.65,
+   "close_date": "2026-12-21",
+   "avg_vol": 306180,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4221,9 +4221,9 @@
      "est": false
     }
    ],
-   "last_close": 360.2,
-   "close_date": "2026-12-18",
-   "avg_vol": 508629,
+   "last_close": 361.6,
+   "close_date": "2026-12-21",
+   "avg_vol": 503016,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4261,9 +4261,9 @@
      "est": false
     }
    ],
-   "last_close": 912.6,
-   "close_date": "2026-12-18",
-   "avg_vol": 1044208,
+   "last_close": 898.9,
+   "close_date": "2026-12-21",
+   "avg_vol": 985037,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4301,9 +4301,9 @@
      "est": false
     }
    ],
-   "last_close": 700.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 56746,
+   "last_close": 695.4,
+   "close_date": "2026-12-21",
+   "avg_vol": 51531,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4341,9 +4341,9 @@
      "est": false
     }
    ],
-   "last_close": 246.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 2241592,
+   "last_close": 235.85,
+   "close_date": "2026-12-21",
+   "avg_vol": 2201663,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4381,9 +4381,9 @@
      "est": false
     }
    ],
-   "last_close": 81.34,
-   "close_date": "2026-12-18",
-   "avg_vol": 614443,
+   "last_close": 81.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 617855,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4426,9 +4426,9 @@
      "est": false
     }
    ],
-   "last_close": 120.35,
-   "close_date": "2026-12-18",
-   "avg_vol": 23933,
+   "last_close": 121.45,
+   "close_date": "2026-12-21",
+   "avg_vol": 23666,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4466,9 +4466,9 @@
      "est": false
     }
    ],
-   "last_close": 174.8,
-   "close_date": "2026-12-18",
-   "avg_vol": 845855,
+   "last_close": 170.88,
+   "close_date": "2026-12-21",
+   "avg_vol": 807096,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4506,9 +4506,9 @@
      "est": false
     }
    ],
-   "last_close": 290.75,
-   "close_date": "2026-12-18",
-   "avg_vol": 888818,
+   "last_close": 294.45,
+   "close_date": "2026-12-21",
+   "avg_vol": 899219,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4551,9 +4551,9 @@
      "est": false
     }
    ],
-   "last_close": 30.4,
-   "close_date": "2026-12-17",
-   "avg_vol": 11066,
+   "last_close": 31.87,
+   "close_date": "2026-12-21",
+   "avg_vol": 11133,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4596,9 +4596,9 @@
      "est": false
     }
    ],
-   "last_close": 111.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 32720,
+   "last_close": 111.35,
+   "close_date": "2026-12-21",
+   "avg_vol": 31160,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4641,9 +4641,9 @@
      "est": false
     }
    ],
-   "last_close": 169.7,
-   "close_date": "2026-12-18",
-   "avg_vol": 90666,
+   "last_close": 166.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 89493,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4681,89 +4681,9 @@
      "est": false
     }
    ],
-   "last_close": 553.55,
-   "close_date": "2026-12-18",
-   "avg_vol": 73403,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "Priority Jewels Ltd.",
-   "slug": "priority-jewels-ipo",
-   "url": "https://www.chittorgarh.com/ipo/priority-jewels-ipo/2435/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-02",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE15EH01014",
-   "nse_symbol": "PRIORITY",
-   "bse_code": 544899,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-02",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 233.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 39256,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "ESDS Software Solution Ltd.",
-   "slug": "esds-software-ipo",
-   "url": "https://www.chittorgarh.com/ipo/esds-software-ipo/1198/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-02",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE0DRI01029",
-   "nse_symbol": "ESDS",
-   "bse_code": 544898,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-02",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 1015.6,
-   "close_date": "2026-12-18",
-   "avg_vol": 553585,
+   "last_close": 531.05,
+   "close_date": "2026-12-21",
+   "avg_vol": 74283,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4806,9 +4726,9 @@
      "est": false
     }
    ],
-   "last_close": 189.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 19433,
+   "last_close": 188.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 18866,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4851,9 +4771,89 @@
      "est": false
     }
    ],
-   "last_close": 30.38,
-   "close_date": "2026-12-18",
-   "avg_vol": 58100,
+   "last_close": 32.58,
+   "close_date": "2026-12-21",
+   "avg_vol": 63800,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "Priority Jewels Ltd.",
+   "slug": "priority-jewels-ipo",
+   "url": "https://www.chittorgarh.com/ipo/priority-jewels-ipo/2435/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-01",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE15EH01014",
+   "nse_symbol": "PRIORITY",
+   "bse_code": 544899,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-01",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 228.8,
+   "close_date": "2026-12-21",
+   "avg_vol": 36288,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "ESDS Software Solution Ltd.",
+   "slug": "esds-software-ipo",
+   "url": "https://www.chittorgarh.com/ipo/esds-software-ipo/1198/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-01",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE0DRI01029",
+   "nse_symbol": "ESDS",
+   "bse_code": 544898,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-01",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 1044.7,
+   "close_date": "2026-12-21",
+   "avg_vol": 560252,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4896,9 +4896,9 @@
      "est": false
     }
    ],
-   "last_close": 104.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 135146,
+   "last_close": 101.5,
+   "close_date": "2026-12-21",
+   "avg_vol": 126880,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4936,9 +4936,9 @@
      "est": false
     }
    ],
-   "last_close": 87.35,
-   "close_date": "2026-12-18",
-   "avg_vol": 2834621,
+   "last_close": 85.54,
+   "close_date": "2026-12-21",
+   "avg_vol": 2618411,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -4949,7 +4949,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-09-30",
+   "d30": "2026-09-29",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -4974,16 +4974,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-09-30",
+     "d": "2026-09-29",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 106.05,
-   "close_date": "2026-12-18",
-   "avg_vol": 46920,
+   "last_close": 103.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 47160,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5026,9 +5026,9 @@
      "est": false
     }
    ],
-   "last_close": 79.45,
-   "close_date": "2026-12-18",
-   "avg_vol": 29200,
+   "last_close": 79.85,
+   "close_date": "2026-12-21",
+   "avg_vol": 28600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5066,9 +5066,9 @@
      "est": false
     }
    ],
-   "last_close": 1750.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 712998,
+   "last_close": 1695.8,
+   "close_date": "2026-12-21",
+   "avg_vol": 695603,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5106,9 +5106,9 @@
      "est": false
     }
    ],
-   "last_close": 78.11,
-   "close_date": "2026-12-18",
-   "avg_vol": 1714702,
+   "last_close": 76.51,
+   "close_date": "2026-12-21",
+   "avg_vol": 1667984,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5146,9 +5146,9 @@
      "est": false
     }
    ],
-   "last_close": 118.94,
-   "close_date": "2026-12-18",
-   "avg_vol": 3049348,
+   "last_close": 120.43,
+   "close_date": "2026-12-21",
+   "avg_vol": 3050961,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5186,9 +5186,9 @@
      "est": false
     }
    ],
-   "last_close": 828.4,
-   "close_date": "2026-12-18",
-   "avg_vol": 238971,
+   "last_close": 878.15,
+   "close_date": "2026-12-21",
+   "avg_vol": 231102,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5226,9 +5226,9 @@
      "est": false
     }
    ],
-   "last_close": 591.75,
-   "close_date": "2026-12-18",
-   "avg_vol": 991496,
+   "last_close": 587.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 1011685,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5266,9 +5266,9 @@
      "est": false
     }
    ],
-   "last_close": 122.08,
-   "close_date": "2026-12-18",
-   "avg_vol": 759724,
+   "last_close": 120.64,
+   "close_date": "2026-12-21",
+   "avg_vol": 753525,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5306,9 +5306,9 @@
      "est": false
     }
    ],
-   "last_close": 70.51,
-   "close_date": "2026-12-18",
-   "avg_vol": 1149208,
+   "last_close": 66.49,
+   "close_date": "2026-12-21",
+   "avg_vol": 1060217,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5346,9 +5346,9 @@
      "est": false
     }
    ],
-   "last_close": 579.95,
-   "close_date": "2026-12-18",
-   "avg_vol": 514639,
+   "last_close": 579.4,
+   "close_date": "2026-12-21",
+   "avg_vol": 500009,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5391,9 +5391,9 @@
      "est": false
     }
    ],
-   "last_close": 132.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 118080,
+   "last_close": 134.65,
+   "close_date": "2026-12-21",
+   "avg_vol": 116240,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5431,9 +5431,9 @@
      "est": false
     }
    ],
-   "last_close": 45.44,
-   "close_date": "2026-12-18",
-   "avg_vol": 2660151,
+   "last_close": 43.66,
+   "close_date": "2026-12-21",
+   "avg_vol": 2641989,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5471,9 +5471,9 @@
      "est": false
     }
    ],
-   "last_close": 264.8,
-   "close_date": "2026-12-18",
-   "avg_vol": 2855203,
+   "last_close": 270.05,
+   "close_date": "2026-12-21",
+   "avg_vol": 2890185,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5516,9 +5516,9 @@
      "est": false
     }
    ],
-   "last_close": 394.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 37400,
+   "last_close": 396.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 36783,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5529,7 +5529,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-09-17",
+   "d30": "2026-09-16",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -5554,16 +5554,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-09-17",
+     "d": "2026-09-16",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 437.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 48560,
+   "last_close": 425.1,
+   "close_date": "2026-12-21",
+   "avg_vol": 47790,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5606,9 +5606,9 @@
      "est": false
     }
    ],
-   "last_close": 89.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 37560,
+   "last_close": 90.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 36480,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5646,9 +5646,9 @@
      "est": false
     }
    ],
-   "last_close": 383.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 390453,
+   "last_close": 373.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 388266,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5686,9 +5686,9 @@
      "est": false
     }
    ],
-   "last_close": 115.1,
-   "close_date": "2026-12-18",
-   "avg_vol": 5205821,
+   "last_close": 116.66,
+   "close_date": "2026-12-21",
+   "avg_vol": 4784796,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5731,9 +5731,9 @@
      "est": false
     }
    ],
-   "last_close": 82.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 17666,
+   "last_close": 82.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 17933,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5771,9 +5771,54 @@
      "est": false
     }
    ],
-   "last_close": 311.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 1308070,
+   "last_close": 307.45,
+   "close_date": "2026-12-21",
+   "avg_vol": 1302725,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "Optimystix Entertainment India Ltd.",
+   "slug": "optimystix-entertainment-ipo",
+   "url": "https://www.chittorgarh.com/ipo/optimystix-entertainment-ipo/2755/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-09-12",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1JZB01022",
+   "nse_symbol": "OPTIMYSTIX",
+   "bse_code": "",
+   "pre_shares": 18268900,
+   "post_shares": 23268900,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": "2026-08-14",
+   "anchor_names": [],
+   "lm": [
+    [
+     480,
+     "LSI Financial Services Pvt.Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-09-12",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 162.6,
+   "close_date": "2026-12-21",
+   "avg_vol": 66053,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5816,9 +5861,9 @@
      "est": false
     }
    ],
-   "last_close": 110.25,
-   "close_date": "2026-12-17",
-   "avg_vol": 24760,
+   "last_close": 105.3,
+   "close_date": "2026-12-21",
+   "avg_vol": 24520,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5856,9 +5901,9 @@
      "est": false
     }
    ],
-   "last_close": 1877.6,
-   "close_date": "2026-12-18",
-   "avg_vol": 534279,
+   "last_close": 1919.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 515598,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5896,54 +5941,9 @@
      "est": false
     }
    ],
-   "last_close": 1414.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 513283,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "Optimystix Entertainment India Ltd.",
-   "slug": "optimystix-entertainment-ipo",
-   "url": "https://www.chittorgarh.com/ipo/optimystix-entertainment-ipo/2755/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-09-11",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1JZB01022",
-   "nse_symbol": "OPTIMYSTIX",
-   "bse_code": "",
-   "pre_shares": 18268900,
-   "post_shares": 23268900,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": "2026-08-14",
-   "anchor_names": [],
-   "lm": [
-    [
-     480,
-     "LSI Financial Services Pvt.Ltd"
-    ]
-   ],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-09-11",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 160.8,
-   "close_date": "2026-12-18",
-   "avg_vol": 67280,
+   "last_close": 1406.4,
+   "close_date": "2026-12-21",
+   "avg_vol": 503940,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -5981,9 +5981,9 @@
      "est": false
     }
    ],
-   "last_close": 152.55,
-   "close_date": "2026-12-18",
-   "avg_vol": 2234143,
+   "last_close": 153.71,
+   "close_date": "2026-12-21",
+   "avg_vol": 2238032,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6021,9 +6021,9 @@
      "est": false
     }
    ],
-   "last_close": 584.8,
-   "close_date": "2026-12-18",
-   "avg_vol": 989646,
+   "last_close": 579.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 949903,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6061,9 +6061,9 @@
      "est": false
     }
    ],
-   "last_close": 37.84,
-   "close_date": "2026-12-18",
-   "avg_vol": 1473461,
+   "last_close": 36.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 1472425,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6106,9 +6106,9 @@
      "est": false
     }
    ],
-   "last_close": 99.93,
-   "close_date": "2026-12-18",
-   "avg_vol": 14400,
+   "last_close": 97.15,
+   "close_date": "2026-12-21",
+   "avg_vol": 14160,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6151,9 +6151,9 @@
      "est": false
     }
    ],
-   "last_close": 171.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 13466,
+   "last_close": 178.15,
+   "close_date": "2026-12-21",
+   "avg_vol": 13813,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6196,9 +6196,9 @@
      "est": false
     }
    ],
-   "last_close": 376.6,
-   "close_date": "2026-12-18",
-   "avg_vol": 85146,
+   "last_close": 378.3,
+   "close_date": "2026-12-21",
+   "avg_vol": 84840,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6241,9 +6241,9 @@
      "est": false
     }
    ],
-   "last_close": 137.6,
-   "close_date": "2026-12-14",
-   "avg_vol": 24960,
+   "last_close": 134.85,
+   "close_date": "2026-12-21",
+   "avg_vol": 24920,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6286,9 +6286,9 @@
      "est": false
     }
    ],
-   "last_close": 99.05,
-   "close_date": "2026-12-18",
-   "avg_vol": 11080,
+   "last_close": 97.1,
+   "close_date": "2026-12-21",
+   "avg_vol": 11600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6326,9 +6326,9 @@
      "est": false
     }
    ],
-   "last_close": 670.95,
-   "close_date": "2026-12-18",
-   "avg_vol": 1101531,
+   "last_close": 682.55,
+   "close_date": "2026-12-21",
+   "avg_vol": 1275875,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6366,9 +6366,9 @@
      "est": false
     }
    ],
-   "last_close": 250.27,
-   "close_date": "2026-12-18",
-   "avg_vol": 227843,
+   "last_close": 253.12,
+   "close_date": "2026-12-21",
+   "avg_vol": 228104,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6411,9 +6411,9 @@
      "est": false
     }
    ],
-   "last_close": 61.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 49013,
+   "last_close": 60.3,
+   "close_date": "2026-12-21",
+   "avg_vol": 40640,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6451,9 +6451,9 @@
      "est": false
     }
    ],
-   "last_close": 788.05,
-   "close_date": "2026-12-18",
-   "avg_vol": 992271,
+   "last_close": 778.15,
+   "close_date": "2026-12-21",
+   "avg_vol": 980525,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6496,9 +6496,9 @@
      "est": false
     }
    ],
-   "last_close": 1240.6,
-   "close_date": "2026-12-18",
-   "avg_vol": 54726,
+   "last_close": 1220.8,
+   "close_date": "2026-12-21",
+   "avg_vol": 53300,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6541,9 +6541,9 @@
      "est": false
     }
    ],
-   "last_close": 112.05,
-   "close_date": "2026-12-18",
-   "avg_vol": 27566,
+   "last_close": 110.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 22333,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6554,7 +6554,7 @@
    "category": "Mainboard",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-28",
+   "d30": "2026-08-26",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -6574,16 +6574,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-28",
+     "d": "2026-08-26",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 215.1,
-   "close_date": "2026-12-18",
-   "avg_vol": 206474,
+   "last_close": 212.15,
+   "close_date": "2026-12-21",
+   "avg_vol": 198488,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6621,9 +6621,9 @@
      "est": false
     }
    ],
-   "last_close": 1609.4,
-   "close_date": "2026-12-18",
-   "avg_vol": 1134470,
+   "last_close": 1569.1,
+   "close_date": "2026-12-21",
+   "avg_vol": 1133591,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6661,9 +6661,9 @@
      "est": false
     }
    ],
-   "last_close": 490.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 443277,
+   "last_close": 490.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 422415,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6751,9 +6751,9 @@
      "est": false
     }
    ],
-   "last_close": 161.85,
-   "close_date": "2026-12-18",
-   "avg_vol": 46213,
+   "last_close": 178.15,
+   "close_date": "2026-12-21",
+   "avg_vol": 46160,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6791,9 +6791,9 @@
      "est": false
     }
    ],
-   "last_close": 575.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 542004,
+   "last_close": 553.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 540788,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6804,7 +6804,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-20",
+   "d30": "2026-08-19",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -6829,16 +6829,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-20",
+     "d": "2026-08-19",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 202.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 31400,
+   "last_close": 209.6,
+   "close_date": "2026-12-21",
+   "avg_vol": 31820,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6849,7 +6849,7 @@
    "category": "Mainboard",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-16",
+   "d30": "2026-08-15",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -6869,16 +6869,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-16",
+     "d": "2026-08-15",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 548.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 1466757,
+   "last_close": 532.15,
+   "close_date": "2026-12-21",
+   "avg_vol": 1433954,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6889,7 +6889,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-16",
+   "d30": "2026-08-15",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -6914,16 +6914,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-16",
+     "d": "2026-08-15",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 805.65,
-   "close_date": "2026-12-18",
-   "avg_vol": 137243,
+   "last_close": 805.7,
+   "close_date": "2026-12-21",
+   "avg_vol": 140736,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6968,9 +6968,9 @@
      "est": false
     }
    ],
-   "last_close": 401.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 29333,
+   "last_close": 381.9,
+   "close_date": "2026-12-21",
+   "avg_vol": 27346,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -6981,7 +6981,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-13",
+   "d30": "2026-08-12",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -7008,16 +7008,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-13",
+     "d": "2026-08-12",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 57.6,
-   "close_date": "2026-12-18",
-   "avg_vol": 7266,
+   "last_close": 56.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 7200,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7055,9 +7055,9 @@
      "est": false
     }
    ],
-   "last_close": 208.43,
-   "close_date": "2026-12-18",
-   "avg_vol": 413540,
+   "last_close": 203.92,
+   "close_date": "2026-12-21",
+   "avg_vol": 411952,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7095,9 +7095,9 @@
      "est": false
     }
    ],
-   "last_close": 540.55,
-   "close_date": "2026-12-18",
-   "avg_vol": 135716,
+   "last_close": 531.95,
+   "close_date": "2026-12-21",
+   "avg_vol": 131302,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7142,9 +7142,9 @@
      "est": false
     }
    ],
-   "last_close": 124.85,
-   "close_date": "2026-12-18",
-   "avg_vol": 78720,
+   "last_close": 118.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 76920,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7182,56 +7182,9 @@
      "est": false
     }
    ],
-   "last_close": 193.19,
-   "close_date": "2026-12-18",
-   "avg_vol": 446281,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "Kratikal Tech Ltd.",
-   "slug": "kratikal-tech-ipo",
-   "url": "https://www.chittorgarh.com/ipo/kratikal-tech-ipo/2844/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-08-02",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1L0M01019",
-   "nse_symbol": "",
-   "bse_code": 544811,
-   "pre_shares": 8160545,
-   "post_shares": 11100545,
-   "prom_pre_pct": 72.58,
-   "prom_post_pct": 53.36,
-   "listing_date": "2026-07-07",
-   "anchor_names": [
-    "Investment by Mutual Fund"
-   ],
-   "lm": [
-    [
-     192,
-     "Beeline Capital Advisors Pvt.Ltd"
-    ]
-   ],
-   "nonprom_pre_shares": 2237621,
-   "nonprom_pre_pct_of_post": 20.16,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-08-02",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 155.6,
-   "close_date": "2026-12-18",
-   "avg_vol": 46100,
+   "last_close": 191.77,
+   "close_date": "2026-12-21",
+   "avg_vol": 417378,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7276,9 +7229,56 @@
      "est": false
     }
    ],
-   "last_close": 115.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 10506,
+   "last_close": 114.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 10666,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "Kratikal Tech Ltd.",
+   "slug": "kratikal-tech-ipo",
+   "url": "https://www.chittorgarh.com/ipo/kratikal-tech-ipo/2844/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-08-01",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1L0M01019",
+   "nse_symbol": "",
+   "bse_code": 544811,
+   "pre_shares": 8160545,
+   "post_shares": 11100545,
+   "prom_pre_pct": 72.58,
+   "prom_post_pct": 53.36,
+   "listing_date": "2026-07-07",
+   "anchor_names": [
+    "Investment by Mutual Fund"
+   ],
+   "lm": [
+    [
+     192,
+     "Beeline Capital Advisors Pvt.Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": 2237621,
+   "nonprom_pre_pct_of_post": 20.16,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-08-01",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 161.35,
+   "close_date": "2026-12-21",
+   "avg_vol": 47866,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7289,7 +7289,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-02",
+   "d30": "2026-08-01",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -7316,16 +7316,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-02",
+     "d": "2026-08-01",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 137.75,
-   "close_date": "2026-12-18",
-   "avg_vol": 19900,
+   "last_close": 141.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 20366,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7336,7 +7336,7 @@
    "category": "Mainboard",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-07-30",
+   "d30": "2026-07-29",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -7356,46 +7356,6 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-07-30",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 76.37,
-   "close_date": "2026-12-18",
-   "avg_vol": 179905,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "Advit Jewels Ltd.",
-   "slug": "advit-jewels-ipo",
-   "url": "https://www.chittorgarh.com/ipo/advit-jewels-ipo/2686/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-07-29",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1SJO01012",
-   "nse_symbol": "RAMBHAJO",
-   "bse_code": 544803,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
      "d": "2026-07-29",
      "sh": null,
      "pct": null,
@@ -7403,9 +7363,9 @@
      "est": false
     }
    ],
-   "last_close": 299.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 80128,
+   "last_close": 76.32,
+   "close_date": "2026-12-21",
+   "avg_vol": 175571,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7450,9 +7410,49 @@
      "est": false
     }
    ],
-   "last_close": 196.3,
-   "close_date": "2026-12-18",
-   "avg_vol": 16133,
+   "last_close": 196.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 15300,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "Advit Jewels Ltd.",
+   "slug": "advit-jewels-ipo",
+   "url": "https://www.chittorgarh.com/ipo/advit-jewels-ipo/2686/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-07-28",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1SJO01012",
+   "nse_symbol": "RAMBHAJO",
+   "bse_code": 544803,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-07-28",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 294.65,
+   "close_date": "2026-12-21",
+   "avg_vol": 75167,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7490,9 +7490,9 @@
      "est": false
     }
    ],
-   "last_close": 86.96,
-   "close_date": "2026-12-18",
-   "avg_vol": 740849,
+   "last_close": 86.98,
+   "close_date": "2026-12-21",
+   "avg_vol": 794721,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7537,9 +7537,9 @@
      "est": false
     }
    ],
-   "last_close": 36.0,
-   "close_date": "2026-12-10",
-   "avg_vol": 15626,
+   "last_close": 35.28,
+   "close_date": "2026-12-21",
+   "avg_vol": 15893,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7577,9 +7577,9 @@
      "est": false
     }
    ],
-   "last_close": 56.47,
-   "close_date": "2026-12-18",
-   "avg_vol": 406621,
+   "last_close": 55.99,
+   "close_date": "2026-12-21",
+   "avg_vol": 409000,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7624,9 +7624,9 @@
      "est": false
     }
    ],
-   "last_close": 242.25,
-   "close_date": "2026-12-18",
-   "avg_vol": 12780,
+   "last_close": 243.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 12260,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7671,9 +7671,56 @@
      "est": false
     }
    ],
-   "last_close": 149.8,
-   "close_date": "2026-12-18",
-   "avg_vol": 36220,
+   "last_close": 149.05,
+   "close_date": "2026-12-21",
+   "avg_vol": 32880,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "Susan Electricals India Ltd.",
+   "slug": "susan-electricals-india-ipo",
+   "url": "https://www.chittorgarh.com/ipo/susan-electricals-india-ipo/2872/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-07-18",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE2L0V01019",
+   "nse_symbol": "",
+   "bse_code": 544793,
+   "pre_shares": 15588795,
+   "post_shares": 20330795,
+   "prom_pre_pct": 92.47,
+   "prom_post_pct": 66.97,
+   "listing_date": "2026-06-18",
+   "anchor_names": [
+    "Investment by Mutual Fund"
+   ],
+   "lm": [
+    [
+     450,
+     "Seren Capital Pvt.Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": 1173836,
+   "nonprom_pre_pct_of_post": 5.77,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-07-18",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 182.55,
+   "close_date": "2026-12-21",
+   "avg_vol": 82933,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7718,56 +7765,9 @@
      "est": false
     }
    ],
-   "last_close": 136.25,
-   "close_date": "2026-12-18",
-   "avg_vol": 31040,
-   "issue_px": null,
-   "chg_from_issue_pct": null
-  },
-  {
-   "company": "Susan Electricals India Ltd.",
-   "slug": "susan-electricals-india-ipo",
-   "url": "https://www.chittorgarh.com/ipo/susan-electricals-india-ipo/2872/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-07-16",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE2L0V01019",
-   "nse_symbol": "",
-   "bse_code": 544793,
-   "pre_shares": 15588795,
-   "post_shares": 20330795,
-   "prom_pre_pct": 92.47,
-   "prom_post_pct": 66.97,
-   "listing_date": "2026-06-18",
-   "anchor_names": [
-    "Investment by Mutual Fund"
-   ],
-   "lm": [
-    [
-     450,
-     "Seren Capital Pvt.Ltd"
-    ]
-   ],
-   "nonprom_pre_shares": 1173836,
-   "nonprom_pre_pct_of_post": 5.77,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-07-16",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ],
-   "last_close": 169.85,
-   "close_date": "2026-12-18",
-   "avg_vol": 82750,
+   "last_close": 133.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 29480,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7812,9 +7812,9 @@
      "est": false
     }
    ],
-   "last_close": 75.7,
-   "close_date": "2026-12-18",
-   "avg_vol": 23960,
+   "last_close": 76.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 22920,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7852,9 +7852,9 @@
      "est": false
     }
    ],
-   "last_close": 58.19,
-   "close_date": "2026-12-18",
-   "avg_vol": 735682,
+   "last_close": 56.78,
+   "close_date": "2026-12-21",
+   "avg_vol": 741410,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7892,9 +7892,9 @@
      "est": false
     }
    ],
-   "last_close": 196.13,
-   "close_date": "2026-12-18",
-   "avg_vol": 316816,
+   "last_close": 190.57,
+   "close_date": "2026-12-21",
+   "avg_vol": 314868,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7939,9 +7939,9 @@
      "est": false
     }
    ],
-   "last_close": 383.7,
-   "close_date": "2026-12-18",
-   "avg_vol": 105700,
+   "last_close": 382.05,
+   "close_date": "2026-12-21",
+   "avg_vol": 102500,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -7986,9 +7986,9 @@
      "est": false
     }
    ],
-   "last_close": 19.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 14600,
+   "last_close": 18.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 15000,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8033,9 +8033,9 @@
      "est": false
     }
    ],
-   "last_close": 22.5,
-   "close_date": "2026-12-16",
-   "avg_vol": 17266,
+   "last_close": 23.9,
+   "close_date": "2026-12-21",
+   "avg_vol": 17800,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8080,9 +8080,9 @@
      "est": false
     }
    ],
-   "last_close": 346.2,
-   "close_date": "2026-12-18",
-   "avg_vol": 96280,
+   "last_close": 338.45,
+   "close_date": "2026-12-21",
+   "avg_vol": 96633,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8128,8 +8128,8 @@
     }
    ],
    "last_close": 360.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 33226,
+   "close_date": "2026-12-21",
+   "avg_vol": 31893,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8140,7 +8140,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-06-21",
+   "d30": "2026-06-20",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -8167,16 +8167,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-06-21",
+     "d": "2026-06-20",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 185.75,
-   "close_date": "2026-12-18",
-   "avg_vol": 34733,
+   "last_close": 187.7,
+   "close_date": "2026-12-21",
+   "avg_vol": 34066,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8187,7 +8187,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-06-14",
+   "d30": "2026-06-13",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -8214,15 +8214,15 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-06-14",
+     "d": "2026-06-13",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 27.48,
-   "close_date": "2026-12-18",
+   "last_close": 27.0,
+   "close_date": "2026-12-21",
    "avg_vol": 12800,
    "issue_px": null,
    "chg_from_issue_pct": null
@@ -8234,7 +8234,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-06-12",
+   "d30": "2026-06-11",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -8261,7 +8261,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-06-12",
+     "d": "2026-06-11",
      "sh": null,
      "pct": null,
      "val": null,
@@ -8315,9 +8315,9 @@
      "est": false
     }
    ],
-   "last_close": 277.7,
-   "close_date": "2026-12-18",
-   "avg_vol": 11120,
+   "last_close": 278.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 11173,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8355,9 +8355,9 @@
      "est": false
     }
    ],
-   "last_close": 316.7,
-   "close_date": "2026-12-18",
-   "avg_vol": 838863,
+   "last_close": 314.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 786550,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8368,7 +8368,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-05-28",
+   "d30": "2026-05-27",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -8395,16 +8395,16 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-05-28",
+     "d": "2026-05-27",
      "sh": null,
      "pct": null,
      "val": null,
      "est": false
     }
    ],
-   "last_close": 242.85,
-   "close_date": "2026-12-18",
-   "avg_vol": 37786,
+   "last_close": 246.4,
+   "close_date": "2026-12-21",
+   "avg_vol": 40613,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8449,9 +8449,9 @@
      "est": false
     }
    ],
-   "last_close": 113.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 24360,
+   "last_close": 114.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 23920,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8489,9 +8489,9 @@
      "est": false
     }
    ],
-   "last_close": 148.24,
-   "close_date": "2026-12-18",
-   "avg_vol": 408359,
+   "last_close": 140.97,
+   "close_date": "2026-12-21",
+   "avg_vol": 411615,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8536,9 +8536,9 @@
      "est": false
     }
    ],
-   "last_close": 65.99,
-   "close_date": "2026-12-18",
-   "avg_vol": 30773,
+   "last_close": 64.5,
+   "close_date": "2026-12-21",
+   "avg_vol": 30826,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8583,8 +8583,8 @@
      "est": false
     }
    ],
-   "last_close": 94.0,
-   "close_date": "2026-12-18",
+   "last_close": 95.0,
+   "close_date": "2026-12-21",
    "avg_vol": 75480,
    "issue_px": null,
    "chg_from_issue_pct": null
@@ -8630,9 +8630,9 @@
      "est": false
     }
    ],
-   "last_close": 866.05,
-   "close_date": "2026-12-18",
-   "avg_vol": 34902,
+   "last_close": 867.9,
+   "close_date": "2026-12-21",
+   "avg_vol": 33136,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8677,9 +8677,9 @@
      "est": false
     }
    ],
-   "last_close": 340.2,
-   "close_date": "2026-12-18",
-   "avg_vol": 12500,
+   "last_close": 344.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 12340,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8717,9 +8717,9 @@
      "est": false
     }
    ],
-   "last_close": 473.65,
-   "close_date": "2026-12-18",
-   "avg_vol": 116933,
+   "last_close": 458.95,
+   "close_date": "2026-12-21",
+   "avg_vol": 117650,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8757,9 +8757,9 @@
      "est": false
     }
    ],
-   "last_close": 473.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 132622,
+   "last_close": 454.95,
+   "close_date": "2026-12-21",
+   "avg_vol": 130669,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8797,9 +8797,9 @@
      "est": false
     }
    ],
-   "last_close": 289.49,
-   "close_date": "2026-12-18",
-   "avg_vol": 957951,
+   "last_close": 283.53,
+   "close_date": "2026-12-21",
+   "avg_vol": 898023,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8844,9 +8844,9 @@
      "est": false
     }
    ],
-   "last_close": 466.65,
-   "close_date": "2026-12-18",
-   "avg_vol": 96506,
+   "last_close": 489.95,
+   "close_date": "2026-12-21",
+   "avg_vol": 97600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8884,9 +8884,9 @@
      "est": false
     }
    ],
-   "last_close": 222.72,
-   "close_date": "2026-12-18",
-   "avg_vol": 3157655,
+   "last_close": 215.84,
+   "close_date": "2026-12-21",
+   "avg_vol": 3158514,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8931,9 +8931,9 @@
      "est": false
     }
    ],
-   "last_close": 207.45,
-   "close_date": "2026-12-18",
-   "avg_vol": 53966,
+   "last_close": 211.35,
+   "close_date": "2026-12-21",
+   "avg_vol": 52450,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -8971,9 +8971,9 @@
      "est": false
     }
    ],
-   "last_close": 502.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 262637,
+   "last_close": 527.45,
+   "close_date": "2026-12-21",
+   "avg_vol": 267449,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9018,9 +9018,9 @@
      "est": false
     }
    ],
-   "last_close": 605.35,
-   "close_date": "2026-12-18",
-   "avg_vol": 34333,
+   "last_close": 618.6,
+   "close_date": "2026-12-21",
+   "avg_vol": 33840,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9058,9 +9058,9 @@
      "est": false
     }
    ],
-   "last_close": 3638.1,
-   "close_date": "2026-12-18",
-   "avg_vol": 100557,
+   "last_close": 3709.5,
+   "close_date": "2026-12-21",
+   "avg_vol": 104015,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9105,9 +9105,9 @@
      "est": false
     }
    ],
-   "last_close": 50.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 14720,
+   "last_close": 50.5,
+   "close_date": "2026-12-21",
+   "avg_vol": 14666,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9152,9 +9152,9 @@
      "est": false
     }
    ],
-   "last_close": 52.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 22240,
+   "last_close": 54.05,
+   "close_date": "2026-12-21",
+   "avg_vol": 23786,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9199,9 +9199,9 @@
      "est": false
     }
    ],
-   "last_close": 685.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 12490,
+   "last_close": 668.5,
+   "close_date": "2026-12-21",
+   "avg_vol": 12250,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9246,9 +9246,9 @@
      "est": false
     }
    ],
-   "last_close": 232.7,
-   "close_date": "2026-12-18",
-   "avg_vol": 36653,
+   "last_close": 228.6,
+   "close_date": "2026-12-21",
+   "avg_vol": 34040,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9293,9 +9293,9 @@
      "est": false
     }
    ],
-   "last_close": 79.15,
-   "close_date": "2026-12-18",
-   "avg_vol": 25100,
+   "last_close": 73.95,
+   "close_date": "2026-12-21",
+   "avg_vol": 24666,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9333,9 +9333,9 @@
      "est": false
     }
    ],
-   "last_close": 602.55,
-   "close_date": "2026-12-18",
-   "avg_vol": 144538,
+   "last_close": 632.65,
+   "close_date": "2026-12-21",
+   "avg_vol": 133818,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9380,9 +9380,9 @@
      "est": false
     }
    ],
-   "last_close": 216.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 29300,
+   "last_close": 208.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 28920,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9420,9 +9420,9 @@
      "est": false
     }
    ],
-   "last_close": 131.35,
-   "close_date": "2026-12-18",
-   "avg_vol": 22566,
+   "last_close": 136.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 22666,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9460,9 +9460,9 @@
      "est": false
     }
    ],
-   "last_close": 509.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 105715,
+   "last_close": 509.95,
+   "close_date": "2026-12-21",
+   "avg_vol": 101108,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9507,9 +9507,9 @@
      "est": false
     }
    ],
-   "last_close": 81.31,
-   "close_date": "2026-12-18",
-   "avg_vol": 58450,
+   "last_close": 77.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 58150,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9554,9 +9554,9 @@
      "est": false
     }
    ],
-   "last_close": 84.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 11040,
+   "last_close": 81.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 10986,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9594,9 +9594,9 @@
      "est": false
     }
    ],
-   "last_close": 1285.8,
-   "close_date": "2026-12-18",
-   "avg_vol": 182536,
+   "last_close": 1312.1,
+   "close_date": "2026-12-21",
+   "avg_vol": 182104,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9681,9 +9681,9 @@
      "est": false
     }
    ],
-   "last_close": 91.19,
-   "close_date": "2026-12-18",
-   "avg_vol": 202470,
+   "last_close": 87.02,
+   "close_date": "2026-12-21",
+   "avg_vol": 206769,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9728,9 +9728,9 @@
      "est": false
     }
    ],
-   "last_close": 213.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 15500,
+   "last_close": 213.2,
+   "close_date": "2026-12-21",
+   "avg_vol": 16540,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9741,7 +9741,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-03-19",
+   "d30": "2026-03-20",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -9768,7 +9768,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-03-19",
+     "d": "2026-03-20",
      "sh": null,
      "pct": null,
      "val": null,
@@ -9822,9 +9822,9 @@
      "est": false
     }
    ],
-   "last_close": 49.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 7520,
+   "last_close": 46.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 7253,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9862,9 +9862,9 @@
      "est": false
     }
    ],
-   "last_close": 859.5,
-   "close_date": "2026-12-18",
-   "avg_vol": 451747,
+   "last_close": 849.8,
+   "close_date": "2026-12-21",
+   "avg_vol": 402875,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9902,9 +9902,9 @@
      "est": false
     }
    ],
-   "last_close": 120.36,
-   "close_date": "2026-12-18",
-   "avg_vol": 607833,
+   "last_close": 113.53,
+   "close_date": "2026-12-21",
+   "avg_vol": 558831,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9949,9 +9949,9 @@
      "est": false
     }
    ],
-   "last_close": 490.2,
-   "close_date": "2026-12-18",
-   "avg_vol": 3000,
+   "last_close": 488.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 2933,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -9996,9 +9996,9 @@
      "est": false
     }
    ],
-   "last_close": 136.55,
-   "close_date": "2026-12-17",
-   "avg_vol": 7893,
+   "last_close": 140.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 7600,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10043,9 +10043,9 @@
      "est": false
     }
    ],
-   "last_close": 212.85,
-   "close_date": "2026-12-18",
-   "avg_vol": 37133,
+   "last_close": 213.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 36733,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10090,9 +10090,9 @@
      "est": false
     }
    ],
-   "last_close": 42.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 26533,
+   "last_close": 40.8,
+   "close_date": "2026-12-21",
+   "avg_vol": 24480,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10184,8 +10184,8 @@
      "est": false
     }
    ],
-   "last_close": 50.44,
-   "close_date": "2026-12-18",
+   "last_close": 48.01,
+   "close_date": "2026-12-21",
    "avg_vol": 21733,
    "issue_px": null,
    "chg_from_issue_pct": null
@@ -10231,9 +10231,9 @@
      "est": false
     }
    ],
-   "last_close": 224.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 45166,
+   "last_close": 220.05,
+   "close_date": "2026-12-21",
+   "avg_vol": 43183,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10278,9 +10278,9 @@
      "est": false
     }
    ],
-   "last_close": 107.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 19100,
+   "last_close": 104.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 19333,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10325,9 +10325,9 @@
      "est": false
     }
    ],
-   "last_close": 179.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 14520,
+   "last_close": 175.35,
+   "close_date": "2026-12-21",
+   "avg_vol": 14920,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10365,9 +10365,9 @@
      "est": false
     }
    ],
-   "last_close": 333.55,
-   "close_date": "2026-12-18",
-   "avg_vol": 3787419,
+   "last_close": 326.1,
+   "close_date": "2026-12-21",
+   "avg_vol": 3699096,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10412,9 +10412,9 @@
      "est": false
     }
    ],
-   "last_close": 182.0,
-   "close_date": "2026-12-18",
-   "avg_vol": 5640,
+   "last_close": 178.95,
+   "close_date": "2026-12-21",
+   "avg_vol": 5760,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10459,9 +10459,9 @@
      "est": false
     }
    ],
-   "last_close": 321.45,
-   "close_date": "2026-12-18",
-   "avg_vol": 63333,
+   "last_close": 321.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 48625,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10499,9 +10499,9 @@
      "est": false
     }
    ],
-   "last_close": 536.7,
-   "close_date": "2026-12-18",
-   "avg_vol": 381003,
+   "last_close": 546.95,
+   "close_date": "2026-12-21",
+   "avg_vol": 301578,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10546,9 +10546,9 @@
      "est": false
     }
    ],
-   "last_close": 129.75,
-   "close_date": "2026-12-18",
-   "avg_vol": 19600,
+   "last_close": 132.45,
+   "close_date": "2026-12-21",
+   "avg_vol": 18533,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10633,9 +10633,9 @@
      "est": false
     }
    ],
-   "last_close": 28.67,
-   "close_date": "2026-12-18",
-   "avg_vol": 3573076,
+   "last_close": 28.24,
+   "close_date": "2026-12-21",
+   "avg_vol": 3525484,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10680,9 +10680,49 @@
      "est": false
     }
    ],
-   "last_close": 104.25,
-   "close_date": "2026-12-18",
-   "avg_vol": 28240,
+   "last_close": 107.0,
+   "close_date": "2026-12-21",
+   "avg_vol": 27866,
+   "issue_px": null,
+   "chg_from_issue_pct": null
+  },
+  {
+   "company": "SFC Environmental Technologies Ltd.",
+   "slug": "sfc-environmental-technologies-ipo",
+   "url": "https://www.chittorgarh.com/ipo/sfc-environmental-technologies-ipo/2070/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-01-27",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE0PKN01028",
+   "nse_symbol": "SFCTECH",
+   "bse_code": 545009,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-01-27",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ],
+   "last_close": 453.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 1142227,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10767,9 +10807,9 @@
      "est": false
     }
    ],
-   "last_close": 110.71,
-   "close_date": "2026-12-18",
-   "avg_vol": 75777,
+   "last_close": 106.01,
+   "close_date": "2026-12-21",
+   "avg_vol": 78364,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10854,9 +10894,9 @@
      "est": false
     }
    ],
-   "last_close": 2006.9,
-   "close_date": "2026-12-18",
-   "avg_vol": 196060,
+   "last_close": 2027.1,
+   "close_date": "2026-12-21",
+   "avg_vol": 198020,
    "issue_px": null,
    "chg_from_issue_pct": null
   },
@@ -10894,9 +10934,9 @@
      "est": false
     }
    ],
-   "last_close": 611.05,
-   "close_date": "2026-12-18",
-   "avg_vol": 1002339,
+   "last_close": 598.25,
+   "close_date": "2026-12-21",
+   "avg_vol": 1002118,
    "issue_px": null,
    "chg_from_issue_pct": null
   }

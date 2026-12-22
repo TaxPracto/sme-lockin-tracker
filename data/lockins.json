@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:07:36+05:30",
+ "generated_at": "2026-12-22T13:15:34+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -7,6 +7,41 @@
   2026
  ],
  "records": [
+  {
+   "company": "Alps Digital Devices Ltd.",
+   "slug": "alps-digital-devices-ipo",
+   "url": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-17",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1XFU01025",
+   "nse_symbol": "ADD",
+   "bse_code": "",
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-17",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
   {
    "company": "Atomberg Technologies Ltd.",
    "slug": "atomberg-technologies-ipo",
@@ -784,7 +819,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-12-25",
+   "d30": "2026-12-26",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -804,7 +839,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-12-25",
+     "d": "2026-12-26",
      "sh": null,
      "pct": null,
      "val": null,
@@ -1177,41 +1212,6 @@
    "isin": "INE0ZCQ01019",
    "nse_symbol": "BLSPOLY",
    "bse_code": 545011,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-11-28",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
-   "company": "SFC Environmental Technologies Ltd.",
-   "slug": "sfc-environmental-technologies-ipo",
-   "url": "https://www.chittorgarh.com/ipo/sfc-environmental-technologies-ipo/2070/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-11-28",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE0PKN01028",
-   "nse_symbol": "SFCTECH",
-   "bse_code": 545009,
    "pre_shares": null,
    "post_shares": null,
    "prom_pre_pct": null,
@@ -1968,6 +1968,46 @@
    ]
   },
   {
+   "company": "Himalayan Solar Ltd.",
+   "slug": "himalayan-solar-ipo",
+   "url": "https://www.chittorgarh.com/ipo/himalayan-solar-ipo/2716/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-31",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1B7I01014",
+   "nse_symbol": "HIMALAYAN",
+   "bse_code": "",
+   "pre_shares": 16218899,
+   "post_shares": 22109699,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": "2026-10-05",
+   "anchor_names": [],
+   "lm": [
+    [
+     147,
+     "Finshore Management Services Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-31",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
    "company": "Sai Urja Indo Ventures Ltd.",
    "slug": "sai-urja-indo-ipo",
    "url": "https://www.chittorgarh.com/ipo/sai-urja-indo-ipo/2655/",
@@ -2064,46 +2104,6 @@
    "listing_date": null,
    "anchor_names": [],
    "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-30",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
-   "company": "Himalayan Solar Ltd.",
-   "slug": "himalayan-solar-ipo",
-   "url": "https://www.chittorgarh.com/ipo/himalayan-solar-ipo/2716/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-30",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1B7I01014",
-   "nse_symbol": "HIMALAYAN",
-   "bse_code": "",
-   "pre_shares": 16218899,
-   "post_shares": 22109699,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": "2026-10-05",
-   "anchor_names": [],
-   "lm": [
-    [
-     147,
-     "Finshore Management Services Ltd"
-    ]
-   ],
    "nonprom_pre_shares": null,
    "nonprom_pre_pct_of_post": null,
    "events": [
@@ -2863,53 +2863,13 @@
    ]
   },
   {
-   "company": "Axiom Gas Engineering Ltd.",
-   "slug": "axiom-gas-engineering-ipo",
-   "url": "https://www.chittorgarh.com/ipo/axiom-gas-engineering-ipo/2193/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-23",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE16J201028",
-   "nse_symbol": "AXIOMGAS",
-   "bse_code": "",
-   "pre_shares": 25946000,
-   "post_shares": 35344000,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": "2026-09-25",
-   "anchor_names": [],
-   "lm": [
-    [
-     427,
-     "SKI Capital Services Ltd"
-    ]
-   ],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-23",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
    "company": "SpectraA Technology Solutions Ltd.",
    "slug": "spectraa-technology-solutions-ipo",
    "url": "https://www.chittorgarh.com/ipo/spectraa-technology-solutions-ipo/2950/",
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-10-22",
+   "d30": "2026-10-23",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -2934,7 +2894,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-10-22",
+     "d": "2026-10-23",
      "sh": null,
      "pct": null,
      "val": null,
@@ -2943,9 +2903,9 @@
    ]
   },
   {
-   "company": "Kheria Autocomp Ltd.",
-   "slug": "kheria-autocomp-ipo",
-   "url": "https://www.chittorgarh.com/ipo/kheria-autocomp-ipo/2760/",
+   "company": "Axiom Gas Engineering Ltd.",
+   "slug": "axiom-gas-engineering-ipo",
+   "url": "https://www.chittorgarh.com/ipo/axiom-gas-engineering-ipo/2193/",
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
@@ -2954,19 +2914,19 @@
    "anchor_shares": null,
    "anchor_investment_cr": null,
    "pct_of_issue": null,
-   "isin": "INE0HOL01013",
-   "nse_symbol": "KHERIAAUTO",
+   "isin": "INE16J201028",
+   "nse_symbol": "AXIOMGAS",
    "bse_code": "",
-   "pre_shares": 11250000,
-   "post_shares": 15848400,
+   "pre_shares": 25946000,
+   "post_shares": 35344000,
    "prom_pre_pct": null,
    "prom_post_pct": null,
-   "listing_date": "2026-09-24",
+   "listing_date": "2026-09-25",
    "anchor_names": [],
    "lm": [
     [
-     120,
-     "SMC Capitals Ltd"
+     427,
+     "SKI Capital Services Ltd"
     ]
    ],
    "nonprom_pre_shares": null,
@@ -3039,6 +2999,46 @@
    "listing_date": null,
    "anchor_names": [],
    "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-21",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Kheria Autocomp Ltd.",
+   "slug": "kheria-autocomp-ipo",
+   "url": "https://www.chittorgarh.com/ipo/kheria-autocomp-ipo/2760/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-21",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE0HOL01013",
+   "nse_symbol": "KHERIAAUTO",
+   "bse_code": "",
+   "pre_shares": 11250000,
+   "post_shares": 15848400,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": "2026-09-24",
+   "anchor_names": [],
+   "lm": [
+    [
+     120,
+     "SMC Capitals Ltd"
+    ]
+   ],
    "nonprom_pre_shares": null,
    "nonprom_pre_pct_of_post": null,
    "events": [
@@ -3393,13 +3393,53 @@
    ]
   },
   {
+   "company": "Amtech Esters Ltd.",
+   "slug": "amtech-esters-ipo",
+   "url": "https://www.chittorgarh.com/ipo/amtech-esters-ipo/2207/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-16",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE0RMA01019",
+   "nse_symbol": "",
+   "bse_code": 544920,
+   "pre_shares": 6445168,
+   "post_shares": 8829168,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": "2026-09-17",
+   "anchor_names": [],
+   "lm": [
+    [
+     989,
+     "Credora Partners Pvt.Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-16",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
    "company": "Veegaland Developers Ltd.",
    "slug": "veegaland-developers-ipo",
    "url": "https://www.chittorgarh.com/ipo/veegaland-developers-ipo/2834/",
    "category": "Mainboard",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-10-16",
+   "d30": "2026-10-15",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -3419,7 +3459,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-10-16",
+     "d": "2026-10-15",
      "sh": null,
      "pct": null,
      "val": null,
@@ -3434,7 +3474,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-10-16",
+   "d30": "2026-10-15",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -3452,46 +3492,6 @@
     [
      76,
      "Hem Securities Ltd"
-    ]
-   ],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-16",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
-   "company": "Amtech Esters Ltd.",
-   "slug": "amtech-esters-ipo",
-   "url": "https://www.chittorgarh.com/ipo/amtech-esters-ipo/2207/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-15",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE0RMA01019",
-   "nse_symbol": "",
-   "bse_code": 544920,
-   "pre_shares": 6445168,
-   "post_shares": 8829168,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": "2026-09-17",
-   "anchor_names": [],
-   "lm": [
-    [
-     989,
-     "Credora Partners Pvt.Ltd"
     ]
    ],
    "nonprom_pre_shares": null,
@@ -4123,76 +4123,6 @@
    ]
   },
   {
-   "company": "Priority Jewels Ltd.",
-   "slug": "priority-jewels-ipo",
-   "url": "https://www.chittorgarh.com/ipo/priority-jewels-ipo/2435/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-02",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE15EH01014",
-   "nse_symbol": "PRIORITY",
-   "bse_code": 544899,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-02",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
-   "company": "ESDS Software Solution Ltd.",
-   "slug": "esds-software-ipo",
-   "url": "https://www.chittorgarh.com/ipo/esds-software-ipo/1198/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-10-02",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE0DRI01029",
-   "nse_symbol": "ESDS",
-   "bse_code": 544898,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-10-02",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
    "company": "Complete Sports & Management India Ltd.",
    "slug": "complete-sports-and-management-ipo",
    "url": "https://www.chittorgarh.com/ipo/complete-sports-and-management-ipo/3182/",
@@ -4259,6 +4189,76 @@
      "Horizon Management Pvt.Ltd"
     ]
    ],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-01",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Priority Jewels Ltd.",
+   "slug": "priority-jewels-ipo",
+   "url": "https://www.chittorgarh.com/ipo/priority-jewels-ipo/2435/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-01",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE15EH01014",
+   "nse_symbol": "PRIORITY",
+   "bse_code": 544899,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-10-01",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "ESDS Software Solution Ltd.",
+   "slug": "esds-software-ipo",
+   "url": "https://www.chittorgarh.com/ipo/esds-software-ipo/1198/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-10-01",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE0DRI01029",
+   "nse_symbol": "ESDS",
+   "bse_code": 544898,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
    "nonprom_pre_shares": null,
    "nonprom_pre_pct_of_post": null,
    "events": [
@@ -4354,7 +4354,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-09-30",
+   "d30": "2026-09-29",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -4379,7 +4379,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-09-30",
+     "d": "2026-09-29",
      "sh": null,
      "pct": null,
      "val": null,
@@ -4864,7 +4864,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-09-17",
+   "d30": "2026-09-16",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -4889,7 +4889,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-09-17",
+     "d": "2026-09-16",
      "sh": null,
      "pct": null,
      "val": null,
@@ -5083,6 +5083,46 @@
    ]
   },
   {
+   "company": "Optimystix Entertainment India Ltd.",
+   "slug": "optimystix-entertainment-ipo",
+   "url": "https://www.chittorgarh.com/ipo/optimystix-entertainment-ipo/2755/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-09-12",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1JZB01022",
+   "nse_symbol": "OPTIMYSTIX",
+   "bse_code": "",
+   "pre_shares": 18268900,
+   "post_shares": 23268900,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": "2026-08-14",
+   "anchor_names": [],
+   "lm": [
+    [
+     480,
+     "LSI Financial Services Pvt.Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-09-12",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
    "company": "LAPL Automotive Ltd.",
    "slug": "lapl-automotive-ipo",
    "url": "https://www.chittorgarh.com/ipo/lapl-automotive-ipo/2300/",
@@ -5179,46 +5219,6 @@
    "listing_date": null,
    "anchor_names": [],
    "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-09-11",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
-   "company": "Optimystix Entertainment India Ltd.",
-   "slug": "optimystix-entertainment-ipo",
-   "url": "https://www.chittorgarh.com/ipo/optimystix-entertainment-ipo/2755/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-09-11",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1JZB01022",
-   "nse_symbol": "OPTIMYSTIX",
-   "bse_code": "",
-   "pre_shares": 18268900,
-   "post_shares": 23268900,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": "2026-08-14",
-   "anchor_names": [],
-   "lm": [
-    [
-     480,
-     "LSI Financial Services Pvt.Ltd"
-    ]
-   ],
    "nonprom_pre_shares": null,
    "nonprom_pre_pct_of_post": null,
    "events": [
@@ -5769,7 +5769,7 @@
    "category": "Mainboard",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-28",
+   "d30": "2026-08-26",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -5789,7 +5789,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-28",
+     "d": "2026-08-26",
      "sh": null,
      "pct": null,
      "val": null,
@@ -5989,7 +5989,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-20",
+   "d30": "2026-08-19",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -6014,7 +6014,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-20",
+     "d": "2026-08-19",
      "sh": null,
      "pct": null,
      "val": null,
@@ -6029,7 +6029,7 @@
    "category": "Mainboard",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-16",
+   "d30": "2026-08-15",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -6049,7 +6049,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-16",
+     "d": "2026-08-15",
      "sh": null,
      "pct": null,
      "val": null,
@@ -6064,7 +6064,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-16",
+   "d30": "2026-08-15",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -6089,7 +6089,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-16",
+     "d": "2026-08-15",
      "sh": null,
      "pct": null,
      "val": null,
@@ -6146,7 +6146,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-13",
+   "d30": "2026-08-12",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -6173,7 +6173,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-13",
+     "d": "2026-08-12",
      "sh": null,
      "pct": null,
      "val": null,
@@ -6329,48 +6329,6 @@
    ]
   },
   {
-   "company": "Kratikal Tech Ltd.",
-   "slug": "kratikal-tech-ipo",
-   "url": "https://www.chittorgarh.com/ipo/kratikal-tech-ipo/2844/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-08-02",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1L0M01019",
-   "nse_symbol": "",
-   "bse_code": 544811,
-   "pre_shares": 8160545,
-   "post_shares": 11100545,
-   "prom_pre_pct": 72.58,
-   "prom_post_pct": 53.36,
-   "listing_date": "2026-07-07",
-   "anchor_names": [
-    "Investment by Mutual Fund"
-   ],
-   "lm": [
-    [
-     192,
-     "Beeline Capital Advisors Pvt.Ltd"
-    ]
-   ],
-   "nonprom_pre_shares": 2237621,
-   "nonprom_pre_pct_of_post": 20.16,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-08-02",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
    "company": "Sampark India Logistics Ltd.",
    "slug": "sampark-india-logistics-ipo",
    "url": "https://www.chittorgarh.com/ipo/sampark-india-logistics-ipo/2711/",
@@ -6413,13 +6371,55 @@
    ]
   },
   {
+   "company": "Kratikal Tech Ltd.",
+   "slug": "kratikal-tech-ipo",
+   "url": "https://www.chittorgarh.com/ipo/kratikal-tech-ipo/2844/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-08-01",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1L0M01019",
+   "nse_symbol": "",
+   "bse_code": 544811,
+   "pre_shares": 8160545,
+   "post_shares": 11100545,
+   "prom_pre_pct": 72.58,
+   "prom_post_pct": 53.36,
+   "listing_date": "2026-07-07",
+   "anchor_names": [
+    "Investment by Mutual Fund"
+   ],
+   "lm": [
+    [
+     192,
+     "Beeline Capital Advisors Pvt.Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": 2237621,
+   "nonprom_pre_pct_of_post": 20.16,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-08-01",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
    "company": "Atharva Polyplast Ltd.",
    "slug": "atharva-polyplast-ipo",
    "url": "https://www.chittorgarh.com/ipo/atharva-polyplast-ipo/2653/",
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-08-02",
+   "d30": "2026-08-01",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -6446,7 +6446,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-08-02",
+     "d": "2026-08-01",
      "sh": null,
      "pct": null,
      "val": null,
@@ -6461,7 +6461,7 @@
    "category": "Mainboard",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-07-30",
+   "d30": "2026-07-29",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -6469,41 +6469,6 @@
    "isin": "INE0ZK601013",
    "nse_symbol": "CSM",
    "bse_code": 544806,
-   "pre_shares": null,
-   "post_shares": null,
-   "prom_pre_pct": null,
-   "prom_post_pct": null,
-   "listing_date": null,
-   "anchor_names": [],
-   "lm": [],
-   "nonprom_pre_shares": null,
-   "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-07-30",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
-   "company": "Advit Jewels Ltd.",
-   "slug": "advit-jewels-ipo",
-   "url": "https://www.chittorgarh.com/ipo/advit-jewels-ipo/2686/",
-   "category": "Mainboard",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-07-29",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE1SJO01012",
-   "nse_symbol": "RAMBHAJO",
-   "bse_code": 544803,
    "pre_shares": null,
    "post_shares": null,
    "prom_pre_pct": null,
@@ -6555,6 +6520,41 @@
    ],
    "nonprom_pre_shares": 539924,
    "nonprom_pre_pct_of_post": 2.52,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-07-28",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Advit Jewels Ltd.",
+   "slug": "advit-jewels-ipo",
+   "url": "https://www.chittorgarh.com/ipo/advit-jewels-ipo/2686/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-07-28",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1SJO01012",
+   "nse_symbol": "RAMBHAJO",
+   "bse_code": 544803,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
    "events": [
     {
      "t": "A30",
@@ -6763,6 +6763,48 @@
    ]
   },
   {
+   "company": "Susan Electricals India Ltd.",
+   "slug": "susan-electricals-india-ipo",
+   "url": "https://www.chittorgarh.com/ipo/susan-electricals-india-ipo/2872/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-07-18",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE2L0V01019",
+   "nse_symbol": "",
+   "bse_code": 544793,
+   "pre_shares": 15588795,
+   "post_shares": 20330795,
+   "prom_pre_pct": 92.47,
+   "prom_post_pct": 66.97,
+   "listing_date": "2026-06-18",
+   "anchor_names": [
+    "Investment by Mutual Fund"
+   ],
+   "lm": [
+    [
+     450,
+     "Seren Capital Pvt.Ltd"
+    ]
+   ],
+   "nonprom_pre_shares": 1173836,
+   "nonprom_pre_pct_of_post": 5.77,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-07-18",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
    "company": "Horizon Reclaim (India) Ltd.",
    "slug": "horizon-reclaim-india-ipo",
    "url": "https://www.chittorgarh.com/ipo/horizon-reclaim-india-ipo/2937/",
@@ -6793,48 +6835,6 @@
    ],
    "nonprom_pre_shares": null,
    "nonprom_pre_pct_of_post": null,
-   "events": [
-    {
-     "t": "A30",
-     "d": "2026-07-16",
-     "sh": null,
-     "pct": null,
-     "val": null,
-     "est": false
-    }
-   ]
-  },
-  {
-   "company": "Susan Electricals India Ltd.",
-   "slug": "susan-electricals-india-ipo",
-   "url": "https://www.chittorgarh.com/ipo/susan-electricals-india-ipo/2872/",
-   "category": "SME",
-   "anchor_allotment_date": null,
-   "boa_date": null,
-   "d30": "2026-07-16",
-   "d90": null,
-   "anchor_shares": null,
-   "anchor_investment_cr": null,
-   "pct_of_issue": null,
-   "isin": "INE2L0V01019",
-   "nse_symbol": "",
-   "bse_code": 544793,
-   "pre_shares": 15588795,
-   "post_shares": 20330795,
-   "prom_pre_pct": 92.47,
-   "prom_post_pct": 66.97,
-   "listing_date": "2026-06-18",
-   "anchor_names": [
-    "Investment by Mutual Fund"
-   ],
-   "lm": [
-    [
-     450,
-     "Seren Capital Pvt.Ltd"
-    ]
-   ],
-   "nonprom_pre_shares": 1173836,
-   "nonprom_pre_pct_of_post": 5.77,
    "events": [
     {
      "t": "A30",
@@ -7175,7 +7175,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-06-21",
+   "d30": "2026-06-20",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -7202,7 +7202,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-06-21",
+     "d": "2026-06-20",
      "sh": null,
      "pct": null,
      "val": null,
@@ -7217,7 +7217,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-06-14",
+   "d30": "2026-06-13",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -7244,7 +7244,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-06-14",
+     "d": "2026-06-13",
      "sh": null,
      "pct": null,
      "val": null,
@@ -7259,7 +7259,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-06-12",
+   "d30": "2026-06-11",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -7286,7 +7286,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-06-12",
+     "d": "2026-06-11",
      "sh": null,
      "pct": null,
      "val": null,
@@ -7378,7 +7378,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-05-28",
+   "d30": "2026-05-27",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -7405,7 +7405,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-05-28",
+     "d": "2026-05-27",
      "sh": null,
      "pct": null,
      "val": null,
@@ -8596,7 +8596,7 @@
    "category": "SME",
    "anchor_allotment_date": null,
    "boa_date": null,
-   "d30": "2026-03-19",
+   "d30": "2026-03-20",
    "d90": null,
    "anchor_shares": null,
    "anchor_investment_cr": null,
@@ -8623,7 +8623,7 @@
    "events": [
     {
      "t": "A30",
-     "d": "2026-03-19",
+     "d": "2026-03-20",
      "sh": null,
      "pct": null,
      "val": null,
@@ -9429,6 +9429,41 @@
     {
      "t": "A30",
      "d": "2026-02-07",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "SFC Environmental Technologies Ltd.",
+   "slug": "sfc-environmental-technologies-ipo",
+   "url": "https://www.chittorgarh.com/ipo/sfc-environmental-technologies-ipo/2070/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2026-01-27",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE0PKN01028",
+   "nse_symbol": "SFCTECH",
+   "bse_code": 545009,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2026-01-27",
      "sh": null,
      "pct": null,
      "val": null,

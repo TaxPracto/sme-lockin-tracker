@@ -5,6 +5,13 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:alps-digital-devices-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🔓 Alps Digital Devices Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/
+END:VEVENT
+BEGIN:VEVENT
 UID:atomberg-technologies-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
@@ -160,8 +167,8 @@ DESCRIPTION:https://www.chittorgarh.com/ipo/foodlink-fb-ipo/2493/
 END:VEVENT
 BEGIN:VEVENT
 UID:watrana-rentals-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 SUMMARY:🔓 Watrana Rentals Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/watrana-rentals-ipo/2503/
 END:VEVENT
