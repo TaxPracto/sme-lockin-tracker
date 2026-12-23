@@ -5,6 +5,20 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:svatantra-microfin-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🔓 Svatantra Microfin Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/
+END:VEVENT
+BEGIN:VEVENT
+UID:sillverton-industries-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🔓 Sillverton Industries Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/
+END:VEVENT
+BEGIN:VEVENT
 UID:alps-digital-devices-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -178,12 +192,5 @@ DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🔓 Mahanadi Coalfields Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/mahanadi-coalfields-ipo/3247/
-END:VEVENT
-BEGIN:VEVENT
-UID:crystal-crop-protection-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:🔓 Crystal Crop Protection Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/crystal-crop-protection-ipo/2813/
 END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:15:34+05:30",
+ "generated_at": "2026-12-23T13:06:47+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -7,6 +7,76 @@
   2026
  ],
  "records": [
+  {
+   "company": "Svatantra Microfin Ltd.",
+   "slug": "svatantra-microfin-ipo",
+   "url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-20",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE00MX01016",
+   "nse_symbol": "SVATANTRA",
+   "bse_code": 545077,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-20",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Sillverton Industries Ltd.",
+   "slug": "sillverton-industries-ipo",
+   "url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-20",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1C2101020",
+   "nse_symbol": "SILLVERTON",
+   "bse_code": 545078,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-20",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
   {
    "company": "Alps Digital Devices Ltd.",
    "slug": "alps-digital-devices-ipo",
