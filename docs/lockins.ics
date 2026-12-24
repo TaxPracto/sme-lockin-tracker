@@ -5,16 +5,44 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:svatantra-microfin-ipo-A30@unlockradar
+UID:carlsberg-india-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
+SUMMARY:🔓 Carlsberg India Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/
+END:VEVENT
+BEGIN:VEVENT
+UID:ujin-pharma-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🔓 Ujin Pharma Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/
+END:VEVENT
+BEGIN:VEVENT
+UID:hotel-polo-towers-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🔓 Hotel Polo Towers Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/
+END:VEVENT
+BEGIN:VEVENT
+UID:appl-containers-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🔓 Appl Containers Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/
+END:VEVENT
+BEGIN:VEVENT
+UID:svatantra-microfin-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
 SUMMARY:🔓 Svatantra Microfin Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/
 END:VEVENT
 BEGIN:VEVENT
 UID:sillverton-industries-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
 SUMMARY:🔓 Sillverton Industries Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/
 END:VEVENT
