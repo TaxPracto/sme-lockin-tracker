@@ -214,11 +214,4 @@ DTEND;VALUE=DATE:20261227
 SUMMARY:🔓 Watrana Rentals Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/watrana-rentals-ipo/2503/
 END:VEVENT
-BEGIN:VEVENT
-UID:mahanadi-coalfields-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:🔓 Mahanadi Coalfields Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/mahanadi-coalfields-ipo/3247/
-END:VEVENT
 END:VCALENDAR
