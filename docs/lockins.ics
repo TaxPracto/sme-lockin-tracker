@@ -207,11 +207,4 @@ DTEND;VALUE=DATE:20261231
 SUMMARY:🔓 Foodlink F&B Holdings (India) Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/foodlink-fb-ipo/2493/
 END:VEVENT
-BEGIN:VEVENT
-UID:watrana-rentals-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:🔓 Watrana Rentals Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/watrana-rentals-ipo/2503/
-END:VEVENT
 END:VCALENDAR
