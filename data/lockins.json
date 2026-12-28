@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:04:43+05:30",
+ "generated_at": "2026-12-28T14:04:32+05:30",
  "source": "chittorgarh.com report #156 + IPO pages",
  "years": [
   2024,
@@ -7,6 +7,76 @@
   2026
  ],
  "records": [
+  {
+   "company": "Apar Advertisers Ltd.",
+   "slug": "apar-advertisers-ipo",
+   "url": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
+   "category": "SME",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-21",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE24BT01017",
+   "nse_symbol": "",
+   "bse_code": 545084,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-21",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
+  {
+   "company": "Anjali Labtech Ltd.",
+   "slug": "anjali-labtech-ipo",
+   "url": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+   "category": "Mainboard",
+   "anchor_allotment_date": null,
+   "boa_date": null,
+   "d30": "2027-01-21",
+   "d90": null,
+   "anchor_shares": null,
+   "anchor_investment_cr": null,
+   "pct_of_issue": null,
+   "isin": "INE1L8901028",
+   "nse_symbol": "ANJALILAB",
+   "bse_code": 545086,
+   "pre_shares": null,
+   "post_shares": null,
+   "prom_pre_pct": null,
+   "prom_post_pct": null,
+   "listing_date": null,
+   "anchor_names": [],
+   "lm": [],
+   "nonprom_pre_shares": null,
+   "nonprom_pre_pct_of_post": null,
+   "events": [
+    {
+     "t": "A30",
+     "d": "2027-01-21",
+     "sh": null,
+     "pct": null,
+     "val": null,
+     "est": false
+    }
+   ]
+  },
   {
    "company": "Carlsberg India Ltd.",
    "slug": "carlsberg-india-ipo",

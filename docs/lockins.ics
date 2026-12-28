@@ -5,6 +5,20 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:apar-advertisers-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🔓 Apar Advertisers Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/
+END:VEVENT
+BEGIN:VEVENT
+UID:anjali-labtech-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🔓 Anjali Labtech Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/
+END:VEVENT
+BEGIN:VEVENT
 UID:carlsberg-india-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
