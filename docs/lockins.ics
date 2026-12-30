@@ -5,6 +5,27 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
+UID:sagar-defence-engineering-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🔓 Sagar Defence Engineering Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/
+END:VEVENT
+BEGIN:VEVENT
+UID:krishna-buildspace-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🔓 Krishna Buildspace Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/
+END:VEVENT
+BEGIN:VEVENT
+UID:supreet-chemicals-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🔓 Supreet Chemicals Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/
+END:VEVENT
+BEGIN:VEVENT
 UID:apar-advertisers-ipo-A30@unlockradar
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
