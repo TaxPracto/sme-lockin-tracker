@@ -235,11 +235,4 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:🔓 A J Packaging Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/
 END:VEVENT
-BEGIN:VEVENT
-UID:foodlink-fb-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:🔓 Foodlink F&B Holdings (India) Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/foodlink-fb-ipo/2493/
-END:VEVENT
 END:VCALENDAR
