@@ -6,233 +6,37 @@ X-WR-CALNAME:Unlock Radar - lock-in expiries
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
 UID:sagar-defence-engineering-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
 SUMMARY:🔓 Sagar Defence Engineering Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/
 END:VEVENT
 BEGIN:VEVENT
-UID:krishna-buildspace-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:🔓 Krishna Buildspace Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/
-END:VEVENT
-BEGIN:VEVENT
 UID:supreet-chemicals-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
 SUMMARY:🔓 Supreet Chemicals Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/
 END:VEVENT
 BEGIN:VEVENT
+UID:krishna-buildspace-ipo-A30@unlockradar
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:🔓 Krishna Buildspace Ltd. — 30D anchor unlock
+DESCRIPTION:https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/
+END:VEVENT
+BEGIN:VEVENT
 UID:apar-advertisers-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
 SUMMARY:🔓 Apar Advertisers Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/
 END:VEVENT
 BEGIN:VEVENT
 UID:anjali-labtech-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
 SUMMARY:🔓 Anjali Labtech Ltd. — 30D anchor unlock
 DESCRIPTION:https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/
-END:VEVENT
-BEGIN:VEVENT
-UID:carlsberg-india-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:🔓 Carlsberg India Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/
-END:VEVENT
-BEGIN:VEVENT
-UID:ujin-pharma-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:🔓 Ujin Pharma Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/
-END:VEVENT
-BEGIN:VEVENT
-UID:hotel-polo-towers-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:🔓 Hotel Polo Towers Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/
-END:VEVENT
-BEGIN:VEVENT
-UID:appl-containers-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:🔓 Appl Containers Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/
-END:VEVENT
-BEGIN:VEVENT
-UID:svatantra-microfin-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:🔓 Svatantra Microfin Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/
-END:VEVENT
-BEGIN:VEVENT
-UID:sillverton-industries-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:🔓 Sillverton Industries Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/
-END:VEVENT
-BEGIN:VEVENT
-UID:alps-digital-devices-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:🔓 Alps Digital Devices Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/
-END:VEVENT
-BEGIN:VEVENT
-UID:atomberg-technologies-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:🔓 Atomberg Technologies Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/
-END:VEVENT
-BEGIN:VEVENT
-UID:oyo-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:🔓 Oravel Stays Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/oyo-ipo/2843/
-END:VEVENT
-BEGIN:VEVENT
-UID:social-worth-technologies-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:🔓 Social Worth Technologies Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/
-END:VEVENT
-BEGIN:VEVENT
-UID:lalbaba-engineering-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:🔓 Lalbaba Engineering Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/
-END:VEVENT
-BEGIN:VEVENT
-UID:aditya-creative-ornaments-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:🔓 Aditya Creative Ornaments Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/
-END:VEVENT
-BEGIN:VEVENT
-UID:incred-holdings-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:🔓 InCred Holdings Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/
-END:VEVENT
-BEGIN:VEVENT
-UID:veritas-finance-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:🔓 Veritas Finance Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/
-END:VEVENT
-BEGIN:VEVENT
-UID:mehta-hitech-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:🔓 Mehta Hitech Industries Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/
-END:VEVENT
-BEGIN:VEVENT
-UID:mother-agri-food-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:🔓 Mother Agri Food Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/
-END:VEVENT
-BEGIN:VEVENT
-UID:milestone-gears-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:🔓 Milestone Gears Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/
-END:VEVENT
-BEGIN:VEVENT
-UID:gujarat-victory-forging-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:🔓 Gujarat Victory Forgings Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/
-END:VEVENT
-BEGIN:VEVENT
-UID:shreyas-fabtech-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:🔓 Shreyas Fabtech Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/
-END:VEVENT
-BEGIN:VEVENT
-UID:tmc-transformers-india-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:🔓 TMC Transformers (India) Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/
-END:VEVENT
-BEGIN:VEVENT
-UID:travelstack-tech-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:🔓 Travelstack Tech Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/
-END:VEVENT
-BEGIN:VEVENT
-UID:integris-medtech-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:🔓 Integris Medtech Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/
-END:VEVENT
-BEGIN:VEVENT
-UID:vishwas-refoils-consumer-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:🔓 Vishwas Refoils & Consumer Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/vishwas-refoils-consumer-ipo/3230/
-END:VEVENT
-BEGIN:VEVENT
-UID:encube-ethicals-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:🔓 Encube Ethicals Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/
-END:VEVENT
-BEGIN:VEVENT
-UID:swara-baby-products-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:🔓 Swara Baby Products Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/
-END:VEVENT
-BEGIN:VEVENT
-UID:monomark-engineering-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:🔓 Monomark Engineering (India) Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/
-END:VEVENT
-BEGIN:VEVENT
-UID:matangi-rubber-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:🔓 Matangi Rubber Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/
-END:VEVENT
-BEGIN:VEVENT
-UID:a-j-packaging-ipo-A30@unlockradar
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:🔓 A J Packaging Ltd. — 30D anchor unlock
-DESCRIPTION:https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/
 END:VEVENT
 END:VCALENDAR
